@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>SEO Services | Technical, Local, Ecommerce &amp; AI Search SEO | Singular Web Tech</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="SEO services Mumbai, technical SEO, AI search optimization, GEO, AEO, local SEO, ecommerce SEO, Singular Web Tech" name="keywords">
+    <meta content="Grow your organic traffic and AI search visibility with Singular Web Tech. We provide data-driven SEO services in Mumbai, optimizing for both Google Search and AI Overviews." name="description">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Singular Web-Tech">
+    <meta property="og:title" content="SEO Services | Technical, Local, Ecommerce &amp; AI Search SEO | Singular Web Tech">
+    <meta property="og:description" content="Grow your organic traffic and AI search visibility with Singular Web Tech. We provide data-driven SEO services in Mumbai, optimizing for both Google Search and AI Overviews.">
+    <link rel="canonical" href="https://www.singularwebtech.com/seo-for-businesses/">
+
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --p1: #0284C7;
+            --p2: #10B981;
+            --dark: #0B132B;
+            --bg: #F0FDF4;
+            --bg-sky: #F0F9FF;
+            --grad: linear-gradient(135deg, #0284C7 0%, #10B981 100%);
+        }
+
+        /* ---- HERO ---- */
+        .pg-hero {
+            background: linear-gradient(135deg, #0B132B 0%, #0F2942 45%, #0284C7 80%, #10B981 100%);
+            padding: 90px 0 70px;
+            position: relative;
+            overflow: hidden;
+        }
+        .pg-hero::before {
+            content: "";
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 10% 50%, rgba(255,255,255,0.04) 0%, transparent 50%),
+                        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='none' stroke='rgba(255,255,255,0.04)' stroke-width='1'/%3E%3C/svg%3E") repeat;
+            pointer-events: none;
+        }
+        .hero-pill {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+            backdrop-filter: blur(8px);
+            color: #fff; font-size: 0.78rem; font-weight: 700;
+            letter-spacing: 1.5px; text-transform: uppercase;
+            padding: 7px 18px; border-radius: 50px; margin-bottom: 20px;
+        }
+        .hero-pill::before { content: ""; width: 6px; height: 6px; background: #34D399; border-radius: 50%; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.4)} }
+        .pg-hero h1 {
+            font-size: clamp(1.9rem, 4.2vw, 3rem);
+            font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 20px;
+        }
+        .pg-hero .lead-text { font-size: 1.03rem; color: rgba(255,255,255,0.82); line-height: 1.75; max-width: 600px; }
+        .hero-img-wrap {
+            position: relative;
+            border-radius: 20px; overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.48);
+            animation: floatY 5s ease-in-out infinite;
+            background: #fff;
+        }
+        .hero-img-wrap img { width: 100%; display: block; }
+        @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+        .hero-btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+        .btn-hero-primary {
+            background: #fff; color: var(--p1); font-weight: 700;
+            border-radius: 50px; padding: 13px 32px; border: none;
+            transition: all .3s; text-decoration: none; font-size: .93rem;
+        }
+        .btn-hero-primary:hover { background: var(--p2); color: #fff; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(16,185,129,.4); }
+        .btn-hero-outline {
+            border: 2px solid rgba(255,255,255,0.4); color: #fff; font-weight: 600;
+            border-radius: 50px; padding: 13px 28px;
+            transition: all .3s; text-decoration: none; font-size: .93rem;
+            background: rgba(255,255,255,0.08); backdrop-filter: blur(4px);
+        }
+        .btn-hero-outline:hover { border-color: #fff; background: rgba(255,255,255,0.18); color: #fff; }
+
+        /* ---- SECTION HELPERS ---- */
+        .sec { padding: 80px 0; }
+        .sec-alt { background: var(--bg-sky); }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-size: 0.74rem; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--p1); margin-bottom: 10px;
+        }
+        .eyebrow::before { content: ""; width: 22px; height: 3px; background: var(--grad); border-radius: 2px; flex-shrink: 0; }
+        .sec-title { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; color: var(--dark); line-height: 1.25; }
+        .sec-desc { color: #64748b; font-size: .97rem; line-height: 1.75; max-width: 680px; }
+
+        /* Problem/Solution boxes */
+        .problem-box {
+            padding: 22px 24px; border-radius: 14px;
+            background: #FFF3E0; border-left: 4px solid #EA580C;
+            margin-bottom: 16px;
+        }
+        .solution-box {
+            padding: 22px 24px; border-radius: 14px;
+            background: #ECFDF5; border-left: 4px solid #10B981;
+        }
+        .problem-box h6 { color: #C2410C; font-weight: 700; margin-bottom: 8px; }
+        .solution-box h6 { color: #047857; font-weight: 700; margin-bottom: 8px; }
+        .problem-box p, .solution-box p { font-size: .91rem; margin: 0; line-height: 1.65; }
+
+        /* ---- FEATURE CARDS ---- */
+        .feat-card {
+            background: #fff; border-radius: 16px; padding: 28px 24px;
+            height: 100%; border: 1px solid rgba(2,132,199,0.12);
+            transition: all .35s cubic-bezier(.165,.84,.44,1);
+            position: relative; overflow: hidden;
+        }
+        .feat-card::before {
+            content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--grad); transform: scaleX(0); transition: .35s; transform-origin: left;
+        }
+        .feat-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(2,132,199,.12); border-color: rgba(2,132,199,.3); }
+        .feat-card:hover::before { transform: scaleX(1); }
+        .feat-icon {
+            width: 52px; height: 52px; background: var(--grad);
+            border-radius: 14px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; color: #fff; margin-bottom: 16px;
+            box-shadow: 0 6px 18px rgba(2,132,199,.28);
+        }
+        .feat-card h5 { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .feat-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+
+        /* ---- PROCESS STEPS ---- */
+        .step-card {
+            display: flex; gap: 18px; align-items: flex-start;
+            padding: 24px; border-radius: 16px; background: #fff;
+            border: 1px solid rgba(2,132,199,.12);
+            transition: all .3s; height: 100%;
+        }
+        .step-card:hover { box-shadow: 0 12px 32px rgba(2,132,199,.12); transform: translateY(-4px); }
+        .step-num {
+            min-width: 48px; height: 48px; background: var(--grad);
+            color: #fff; font-size: 1rem; font-weight: 800;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 6px 16px rgba(2,132,199,.32); flex-shrink: 0;
+        }
+        .step-body h5 { font-weight: 700; color: var(--dark); font-size: .97rem; margin-bottom: 6px; }
+        .step-body p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+
+        /* ---- AI SEARCH CARDS ---- */
+        .ai-card {
+            background: #fff; border-radius: 16px; padding: 26px 22px;
+            height: 100%; border: 1px solid rgba(16,185,129,0.18);
+            transition: all .3s;
+        }
+        .ai-card:hover { transform: translateY(-6px); box-shadow: 0 16px 36px rgba(16,185,129,.12); border-color: var(--p2); }
+        .ai-icon {
+            width: 46px; height: 46px; border-radius: 12px;
+            background: var(--bg); color: var(--p2);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.25rem; margin-bottom: 14px;
+        }
+        .ai-card h5 { font-weight: 700; color: var(--dark); font-size: .97rem; margin-bottom: 8px; }
+        .ai-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+
+        /* ---- SEO + PAID INFO BOX ---- */
+        .seo-info-box {
+            background: var(--bg-sky); border-radius: 20px; padding: 48px;
+            border: 1px solid rgba(2,132,199,.15); position: relative; overflow: hidden;
+        }
+        .seo-info-box::before {
+            content: "SERP"; position: absolute; right: -10px; top: -10px;
+            font-size: 6rem; font-weight: 900; color: rgba(2,132,199,.05); line-height: 1;
+            pointer-events: none;
+        }
+
+        /* ---- KPI CARDS ---- */
+        .kpi-card {
+            background: #fff; border-radius: 14px; padding: 22px;
+            border: 1px solid rgba(2,132,199,.12);
+            display: flex; align-items: flex-start; gap: 14px;
+            height: 100%; transition: .3s;
+        }
+        .kpi-card:hover { border-color: var(--p2); box-shadow: 0 10px 26px rgba(16,185,129,.12); transform: translateY(-4px); }
+        .kpi-icon {
+            width: 44px; height: 44px; border-radius: 12px;
+            background: var(--grad); color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.15rem; flex-shrink: 0;
+        }
+        .kpi-card h6 { font-weight: 700; color: var(--dark); margin-bottom: 4px; font-size: .95rem; }
+        .kpi-card p { font-size: .85rem; color: #64748b; margin: 0; line-height: 1.55; }
+
+        /* ---- COST FACTORS ---- */
+        .cost-card {
+            background: #fff; border-radius: 14px; padding: 24px;
+            height: 100%; border: 1px solid rgba(2,132,199,.12);
+            transition: .3s;
+        }
+        .cost-card:hover { border-color: var(--p1); box-shadow: 0 10px 28px rgba(2,132,199,.12); transform: translateY(-4px); }
+        .cost-num {
+            font-size: 2rem; font-weight: 800;
+            background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text; line-height: 1; margin-bottom: 8px;
+        }
+        .cost-card h5 { font-weight: 700; color: var(--dark); font-size: .97rem; margin-bottom: 8px; }
+        .cost-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+
+        /* ---- FAQ ---- */
+        .faq-item {
+            background: #fff; border-radius: 14px; margin-bottom: 12px;
+            border: 1px solid rgba(2,132,199,.12); overflow: hidden;
+            transition: .3s;
+        }
+        .faq-item:hover { border-color: rgba(2,132,199,.3); }
+        .faq-q {
+            padding: 20px 24px; font-weight: 700; color: var(--dark);
+            cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+            font-size: .97rem; transition: .2s;
+        }
+        .faq-q .fi { transition: transform .3s; color: var(--p1); font-size: 1.1rem; flex-shrink: 0; margin-left: 12px; }
+        .faq-a {
+            padding: 0 24px; max-height: 0; overflow: hidden;
+            transition: all .4s; color: #475569; font-size: .93rem; line-height: 1.75;
+        }
+        .faq-item.open .faq-q { color: var(--p1); }
+        .faq-item.open .faq-q .fi { transform: rotate(45deg); }
+        .faq-item.open .faq-a { max-height: 400px; padding: 0 24px 20px; }
+
+        /* ---- RELATED SERVICES ---- */
+        .rel-card {
+            border-radius: 14px; overflow: hidden;
+            border: 1px solid rgba(0,0,0,.08); transition: .3s; height: 100%; background: #fff;
+        }
+        .rel-card:hover { transform: translateY(-6px); box-shadow: 0 16px 36px rgba(0,0,0,.1); }
+        .rel-top { height: 5px; background: var(--grad); }
+        .rel-body { padding: 24px; }
+        .rel-body .ri { font-size: 2rem; color: var(--p1); margin-bottom: 12px; display: block; }
+        .rel-body h6 { font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .rel-body p { font-size: .83rem; color: #64748b; margin-bottom: 12px; line-height: 1.55; }
+        .rel-body a { font-size: .87rem; font-weight: 600; color: var(--p1); text-decoration: none; }
+        .rel-body a:hover { text-decoration: underline; }
+
+        /* ---- CTA ---- */
+        .cta-sec {
+            background: var(--dark); padding: 80px 0; position: relative; overflow: hidden;
+        }
+        .cta-sec::before {
+            content: ""; position: absolute; inset: 0;
+            background: radial-gradient(circle at 15% 60%, rgba(2,132,199,.45) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 40%, rgba(16,185,129,.35) 0%, transparent 55%);
+        }
+        .cta-sec h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); font-weight: 800; color: #fff; }
+        .cta-sec p.sub { color: rgba(255,255,255,.78); font-size: 1rem; max-width: 620px; margin: 0 auto 36px; }
+        .btn-cta-w {
+            background: #fff; color: var(--p1); font-weight: 700;
+            border-radius: 50px; padding: 14px 36px; text-decoration: none; font-size: .95rem;
+            transition: .3s; border: 2px solid #fff; display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-cta-w:hover { background: transparent; color: #fff; }
+        .btn-cta-o {
+            border: 2px solid rgba(255,255,255,.4); color: #fff; font-weight: 600;
+            border-radius: 50px; padding: 14px 28px; text-decoration: none; font-size: .95rem;
+            transition: .3s; display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-cta-o:hover { border-color: #fff; background: rgba(255,255,255,.12); color: #fff; }
+    </style>
+</head>
+<body>
+
+    <!-- Spinner -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width:3rem;height:3rem;"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="container-fluid bg-dark-blue text-white d-none d-lg-flex">
+        <div class="container py-2">
+            <div class="d-flex align-items-center">
+                <a href="index.html"><h2 class="text-white fw-bold m-0">SINGULAR WEB-TECH</h2></a>
+                <div class="ms-auto d-flex align-items-center">
+                    <small class="ms-4"><i class="fa fa-envelope me-2"></i><a href="mailto:enquiry@singularwebtech.com" class="text-white">enquiry@singularwebtech.com</a></small>
+                    <small class="ms-4"><i class="fa fa-phone-alt me-2"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></small>
+                    <div class="ms-3 d-flex">
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container-fluid bg-white sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
+                <a href="index.html" class="navbar-brand d-lg-none"><img src="img/Logo_singular-final.png" class="img-fluid" style="width:40px;" alt="Logo"> SINGULAR WEB-TECH</a>
+                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav">
+                        <a href="index.html" class="nav-item d-none d-md-block"><img src="img/Logo_singular-final.png" class="navbar-brand" style="width:50px;" alt="Logo"></a>
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Services</a>
+                            <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0 shadow">
+                                <a href="web-designing.html" class="dropdown-item">Web Designing</a>
+                                <a href="website-development-for-businesses.html" class="dropdown-item">Web Development</a>
+                                <a href="google-business-profile-optimization-for-businesses.html" class="dropdown-item">Google Business Profile</a>
+                                <a href="google-ads-services-for-businesses.html" class="dropdown-item">Google Ads</a>
+                                <a href="meta-ads-services-for-businesses.html" class="dropdown-item">Meta Ads</a>
+                                <a href="seo-for-businesses.html" class="dropdown-item active">SEO</a>
+                                <a href="domain-registration.html" class="dropdown-item">Domain Registration</a>
+                                <a href="web-hosting.html" class="dropdown-item">Web Hosting</a>
+                                <a href="email-hosting.html" class="dropdown-item">Email Hosting</a>
+                                <a href="payment-gateway.html" class="dropdown-item">Payment Gateway</a>
+                            </div>
+                        </div>
+                        <a href="work.html" class="nav-item nav-link">Work</a>
+                        <a href="reviews.html" class="nav-item nav-link">Reviews</a>
+                        <a href="suport.html" class="nav-item nav-link">Support</a>
+                        <a href="blogs.html" class="nav-item nav-link">Blogs</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <div class="ms-auto d-none d-lg-block">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-2 px-4">Get A Quote</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="getQuote" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold">Request a Comprehensive SEO Audit</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-sm-6"><div class="form-floating"><input type="text" class="form-control" id="qn" placeholder="Name"><label for="qn">Your Name</label></div></div>
+                            <div class="col-sm-6"><div class="form-floating"><input type="tel" class="form-control" id="qp" placeholder="Mobile"><label for="qp">Mobile Number</label></div></div>
+                            <div class="col-12"><div class="form-floating"><input type="email" class="form-control" id="qe" placeholder="Email"><label for="qe">Email Address</label></div></div>
+                            <div class="col-12"><div class="form-floating">
+                                <select class="form-select" id="qs">
+                                    <option selected>SEO Services</option>
+                                    <option>Website Development Services</option>
+                                    <option>Google Ads</option>
+                                    <option>Meta Ads</option>
+                                    <option>Google Business Profile</option>
+                                    <option>Domain Registration</option>
+                                    <option>Web Hosting</option>
+                                    <option>Payment Gateway</option>
+                                </select>
+                                <label for="qs">Service Required</label>
+                            </div></div>
+                            <div class="col-12"><div class="form-floating"><textarea class="form-control" id="qm" placeholder="Message" style="height:85px"></textarea><label for="qm">Brief Project Details</label></div></div>
+                            <div class="col-12"><button class="btn btn-primary w-100 py-3 fw-bold rounded-pill" type="submit">Send My Request</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="pg-hero">
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="hero-pill">SEO &amp; AI Search Optimization</span>
+                    <nav aria-label="breadcrumb" class="mb-3">
+                        <ol class="breadcrumb mb-0" style="--bs-breadcrumb-divider-color:rgba(255,255,255,0.4)">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#" class="text-white-50">Services</a></li>
+                            <li class="breadcrumb-item text-white active">SEO Services</li>
+                        </ol>
+                    </nav>
+                    <h1>SEO Services That Grow Organic Search and AI Search Visibility</h1>
+                    <p class="lead-text">At Singular Web Tech, we provide comprehensive SEO services designed to capture traffic across both traditional search results and modern generative AI features. We move beyond outdated keyword stuffing to build topically authoritative, technically flawless, and AI-optimized websites that rank higher, earn AI citations, and drive measurable business growth.</p>
+                    <div class="hero-btn-row">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn-hero-primary"><i class="bi bi-chat-dots me-2"></i>Get Free SEO Audit</a>
+                        <a href="tel:8108062510" class="btn-hero-outline"><i class="fa fa-phone-alt me-2"></i>+91 81080 62510</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
+                    <div class="hero-img-wrap">
+                        <img src="img/service-seo.jpg" alt="SEO Services - Singular Web Tech" onerror="this.src='img/services/seo.png'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: SEO HAS CHANGED ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="eyebrow">Who This Is For</span>
+                    <h2 class="sec-title">SEO Has Changed—The Goal Hasn't</h2>
+                    <p class="sec-desc mt-3"><strong>Who this is for:</strong> B2B companies, B2C brands, ecommerce stores, and local businesses in Mumbai and across India looking to build sustainable, long-term organic growth.</p>
+
+                    <div class="problem-box mt-4">
+                        <h6><i class="bi bi-exclamation-triangle-fill me-2"></i>The Problem</h6>
+                        <p>Search is no longer just about 10 blue links. With the rise of AI Overviews, AI Mode, and generative search, user behavior has shifted. Businesses relying on old-school SEO tactics are seeing stagnant traffic, while competitors who adapt to AI search are capturing the majority of high-intent clicks.</p>
+                    </div>
+                    <div class="solution-box">
+                        <h6><i class="bi bi-check-circle-fill me-2"></i>Our Solution</h6>
+                        <p>The goal of SEO—connecting your business with people actively looking for your solutions—remains exactly the same. But the methodology must evolve. We combine rock-solid Technical SEO with Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) to ensure your brand is visible whether a user is scrolling through traditional search results or reading an AI-generated summary.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.15s">
+                    <div class="p-4 p-lg-5 rounded-4" style="background:var(--bg-sky);border:1px solid rgba(2,132,199,.15);">
+                        <span class="eyebrow">Bottom-Line Metrics</span>
+                        <h2 class="sec-title mt-1" style="font-size:1.65rem;">How We Measure SEO Success</h2>
+                        <p class="text-muted mt-2 mb-4" style="font-size:.94rem;">We don’t just report on keyword rankings. We track metrics that impact your bottom line:</p>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-graph-up"></i></div>
+                                <div>
+                                    <h6>Organic Visibility &amp; Non-Brand Growth</h6>
+                                    <p>Are we attracting new potential customers, or just people already looking for your company name?</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-currency-rupee"></i></div>
+                                <div>
+                                    <h6>Conversions &amp; Revenue</h6>
+                                    <p>Tracking actual leads, form fills, and sales generated from organic traffic.</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-stars"></i></div>
+                                <div>
+                                    <h6>SERP Features &amp; AI Visibility</h6>
+                                    <p>Monitoring your presence in featured snippets, People Also Ask, and AI Overviews.</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-cpu-fill"></i></div>
+                                <div>
+                                    <h6>Generative AI Performance</h6>
+                                    <p>Utilizing Google Search Console’s dedicated Generative AI performance report (rolled out globally in August 2026) to track exactly how your site is performing in AI Mode and AI Overviews.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: OUR SEO SERVICES ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">End-to-End Search Optimization</span>
+                <h2 class="sec-title mt-1">Our SEO Services</h2>
+                <p class="sec-desc mx-auto mt-3">We offer end-to-end search optimization tailored to your business model:</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-gear-fill"></i></div>
+                        <h5>Technical SEO</h5>
+                        <p>Fixing crawlability, site speed, indexation issues, and core web vitals so search engines can actually read your site.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-file-earmark-code-fill"></i></div>
+                        <h5>On-Page SEO</h5>
+                        <p>Optimizing title tags, meta descriptions, heading structures, and internal linking for maximum relevance.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-journal-text"></i></div>
+                        <h5>Content SEO</h5>
+                        <p>Creating topically aligned, evidence-rich content that answers user queries and satisfies search intent.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-cart-check-fill"></i></div>
+                        <h5>Ecommerce SEO</h5>
+                        <p>Optimizing product pages, category structures, and schema to drive online sales.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <h5>Local SEO</h5>
+                        <p>Dominating the Google Maps "Local Pack" and local search results (<a href="google-business-profile-optimization-for-businesses.html" style="color:var(--p1);font-weight:600;text-decoration:none">Google Business Profile Optimization</a>).</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-globe2"></i></div>
+                        <h5>International SEO</h5>
+                        <p>Implementing hreflang tags and regional strategies for businesses targeting global markets.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-link-45deg"></i></div>
+                        <h5>Digital PR &amp; Link Acquisition</h5>
+                        <p>Earning high-authority backlinks to build your domain’s trust and prominence.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-bar-chart-fill"></i></div>
+                        <h5>Analytics &amp; Reporting</h5>
+                        <p>Setting up GA4, Search Console, and custom dashboards to track what actually matters.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-cpu-fill"></i></div>
+                        <h5>AI Search Optimization (AEO/GEO)</h5>
+                        <p>Structuring your content to be easily extracted and cited by AI search engines and LLMs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: OUR SEO PROCESS ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Step by Step</span>
+                <h2 class="sec-title mt-1">Our SEO Process</h2>
+                <p class="sec-desc mx-auto mt-3">We follow a rigorous, data-driven methodology to ensure sustainable growth:</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="step-card">
+                        <div class="step-num">01</div>
+                        <div class="step-body">
+                            <h5>Discovery</h5>
+                            <p>Understanding your business goals, target audience, and competitive landscape.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="step-card">
+                        <div class="step-num">02</div>
+                        <div class="step-body">
+                            <h5>Technical Audit</h5>
+                            <p>Deep-dive into your website’s architecture, code, and crawlability to identify foundational roadblocks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="step-card">
+                        <div class="step-num">03</div>
+                        <div class="step-body">
+                            <h5>Search-Intent Research</h5>
+                            <p>Mapping out the exact questions and queries your customers are asking at every stage of the buyer journey.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="step-card">
+                        <div class="step-num">04</div>
+                        <div class="step-body">
+                            <h5>Competitive &amp; SERP Analysis</h5>
+                            <p>Analyzing what is currently ranking (and getting cited by AI) for your target terms.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="step-card">
+                        <div class="step-num">05</div>
+                        <div class="step-body">
+                            <h5>Information Architecture</h5>
+                            <p>Structuring your website and URL paths for logical user navigation and search engine crawling.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="step-card">
+                        <div class="step-num">06</div>
+                        <div class="step-body">
+                            <h5>Content Creation &amp; Optimization</h5>
+                            <p>Developing high-quality, evidence-backed content that directly answers user queries.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="step-card">
+                        <div class="step-num">07</div>
+                        <div class="step-body">
+                            <h5>Authority Building</h5>
+                            <p>Executing digital PR and strategic link-building to boost your domain's trust flow.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="step-card">
+                        <div class="step-num">08</div>
+                        <div class="step-body">
+                            <h5>Measurement</h5>
+                            <p>Tracking rankings, organic traffic, AI visibility, and conversions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="step-card">
+                        <div class="step-num">09</div>
+                        <div class="step-body">
+                            <h5>Continuous Optimization</h5>
+                            <p>SEO is never "done." We continuously refine based on algorithm updates and performance data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: HOW WE OPTIMIZE FOR AI SEARCH ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">GEO &amp; AEO Advantage</span>
+                <h2 class="sec-title mt-1">How We Optimize for AI Search</h2>
+                <p class="sec-desc mx-auto mt-3">This is where Singular Web Tech differentiates itself. To get cited in AI Overviews and AI Mode, your content must be highly extractable. We optimize for AI search by focusing on:</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-chat-square-quote-fill"></i></div>
+                        <h5>Direct-Answer Sections</h5>
+                        <p>Providing clear, concise, 40–80 word answers to specific queries right at the top of sections.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-clipboard-data-fill"></i></div>
+                        <h5>Evidence &amp; Data</h5>
+                        <p>Including specific numbers, original research, comparisons, and step-by-step procedures that AI models look for to verify facts.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-diagram-2-fill"></i></div>
+                        <h5>Entity Relationships</h5>
+                        <p>Clearly defining how your brand, services, and industry concepts relate to one another.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-node-plus-fill"></i></div>
+                        <h5>Query Fan-Out</h5>
+                        <p>Structuring content to naturally cover the related subtopics and follow-up questions AI systems explore.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-code-square"></i></div>
+                        <h5>Structured Information</h5>
+                        <p>Using clean HTML, logical heading hierarchies, and appropriate schema markup.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="ai-card">
+                        <div class="ai-icon"><i class="bi bi-patch-check-fill"></i></div>
+                        <h5>Brand &amp; Entity Consistency</h5>
+                        <p>Ensuring your business information is identical across your website, GBP, and the wider web.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="p-4 rounded-4 mt-4 text-center wow fadeInUp" data-wow-delay="0.25s" style="background:#fff;border:1px solid rgba(16,185,129,.25)">
+                <p class="mb-0" style="color:var(--dark);font-size:.95rem;"><strong>Note:</strong> We do not use "GEO hacks" or fake authority signals. We focus on creating unique, first-hand, non-commodity content that Google and AI systems genuinely value.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: SEO + PAID SEARCH ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="seo-info-box wow fadeInUp" data-wow-delay="0.1s">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">Dominate the Entire SERP</span>
+                        <h2 class="sec-title mt-1">SEO + Paid Search: How They Work Together</h2>
+                        <p class="mt-3" style="color:#334155;line-height:1.75;font-size:.97rem">SEO and <a href="google-ads-services-for-businesses.html" style="color:var(--p1);font-weight:700;text-decoration:none">Google Ads</a> are not mutually exclusive; they are a powerful combination.</p>
+                        <p class="mt-3 mb-0" style="color:#334155;line-height:1.75;font-size:.97rem">While SEO builds long-term, cost-efficient organic authority, Google Ads captures immediate, high-intent demand. We use paid search data (like high-converting keywords and search terms) to inform our SEO content strategy, and we use SEO to capture the broad, informational queries that would be too expensive to bid on via PPC. Together, they dominate the entire search engine results page (SERP).</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="google-ads-services-for-businesses.html" class="btn btn-primary rounded-pill py-3 px-4 fw-bold"><i class="bi bi-graph-up me-2"></i>Explore Google Ads Management</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: HOW MUCH DO SEO SERVICES COST ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="row align-items-start g-5">
+                <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="eyebrow">Transparent Pricing</span>
+                    <h2 class="sec-title mt-1">How Much Do SEO Services Cost?</h2>
+                    <p class="sec-desc mt-3">SEO is a long-term investment, and pricing reflects the scope of work required to achieve your goals. Costs are determined by:</p>
+                    <div class="mt-4">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-3 px-5 me-2 fw-bold"><i class="bi bi-chat-dots me-2"></i>Contact Singular Web Tech</a>
+                    </div>
+                    <p class="text-muted mt-3" style="font-size:.88rem;">Contact Singular Web Tech for a comprehensive SEO audit and a customized, transparent proposal.</p>
+                </div>
+                <div class="col-lg-7 wow fadeInRight" data-wow-delay="0.15s">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="cost-card">
+                                <div class="cost-num">01</div>
+                                <h5>Industry Competitiveness</h5>
+                                <p>Ranking for "plumber in Mumbai" requires a different strategy and budget than ranking for "enterprise SaaS software in India."</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="cost-card">
+                                <div class="cost-num">02</div>
+                                <h5>Current Website Health</h5>
+                                <p>A brand-new website requires foundational technical and content work, while an established site might just need advanced optimization and link building.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <div class="cost-card">
+                                <div class="cost-num">03</div>
+                                <h5>Scope of Deliverables</h5>
+                                <p>The volume of new content production, technical development hours, and digital PR outreach required each month.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: FAQ ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Common Questions</span>
+                <h2 class="sec-title mt-1">Frequently Asked Questions About SEO</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="faq-q">Q. How long does it take to see results from SEO?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">SEO is a compounding strategy. While technical fixes can yield quick indexing improvements, significant organic traffic growth typically takes 3 to 6 months. AI search visibility and high-competition keyword rankings often take 6 to 12 months of consistent effort.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.15s">
+                        <div class="faq-q">Q. What is the difference between traditional SEO and AI search optimization (GEO/AEO)?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Traditional SEO focuses on ranking in the standard list of 10 blue links. AI search optimization (GEO/AEO) focuses on structuring your content with clear definitions, data, and direct answers so that generative AI models (like Google's AI Overviews) extract and cite your information in their summaries. We do both.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="faq-q">Q. Do you guarantee #1 rankings on Google?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">No ethical SEO agency can guarantee a #1 ranking, as Google’s algorithm is dynamic and influenced by over 200 factors. We guarantee transparency, strict adherence to Google’s Webmaster Guidelines, and a relentless focus on improving your organic visibility and business outcomes.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.25s">
+                        <div class="faq-q">Q. Will AI search kill organic website traffic?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">No. While AI Overviews answer simple queries, users still click through to websites for deep-dive information, complex purchasing decisions, and brand trust. By optimizing for both traditional search and AI citations, we ensure your brand remains visible regardless of how the user searches.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="faq-q">Q. Do I need to change my website code for AI search?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Not necessarily. AI search relies heavily on high-quality, well-structured text. We focus on optimizing your content structure, internal linking, and adding clear, extractable evidence. We only recommend code changes if a technical audit reveals crawlability or speed issues blocking search engines.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RELATED SERVICES ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Our Services</span>
+                <h2 class="sec-title mt-1">Explore Our Other Services</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-code-square ri"></i>
+                            <h6>Website Creation</h6>
+                            <p>Fast, secure, and SEO-ready custom websites that turn visitors into customers.</p>
+                            <a href="website-development-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-graph-up ri"></i>
+                            <h6>Google Ads</h6>
+                            <p>ROI-driven PPC campaigns that drive qualified traffic and generate leads.</p>
+                            <a href="google-ads-services-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-share ri"></i>
+                            <h6>Meta Ads</h6>
+                            <p>Facebook and Instagram advertising that turns reach into leads and sales.</p>
+                            <a href="meta-ads-services-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.25s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-geo-alt ri"></i>
+                            <h6>Google Business Profile</h6>
+                            <p>Dominate local search and the Google Maps 3-Pack for your area.</p>
+                            <a href="google-business-profile-optimization-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-globe2 ri"></i>
+                            <h6>Domain Registration</h6>
+                            <p>Secure your brand identity with the perfect domain name and DNS setup.</p>
+                            <a href="domain-registration.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-hdd-network ri"></i>
+                            <h6>Web Hosting</h6>
+                            <p>Reliable NVMe SSD hosting with 99.9% uptime and free SSL included.</p>
+                            <a href="web-hosting.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-credit-card ri"></i>
+                            <h6>Payment Gateway</h6>
+                            <p>Integrate Razorpay, Cashfree, and Stripe seamlessly into your website.</p>
+                            <a href="payment-gateway.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-sec">
+        <div class="container position-relative text-center">
+            <div class="wow fadeInUp" data-wow-delay="0.1s">
+                <span class="d-inline-block px-3 py-2 rounded-pill mb-3 fw-bold" style="background:rgba(255,255,255,0.12);color:#fff;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase">Get Started Today</span>
+                <h2>Ready to Rank Higher in Google &amp; AI Search?</h2>
+                <p class="sub">Contact Singular Web Tech for a comprehensive SEO audit and a customized, transparent proposal.</p>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <a href="#getQuote" data-bs-toggle="modal" class="btn-cta-w"><i class="bi bi-chat-dots"></i>Get Free SEO Audit</a>
+                    <a href="tel:8108062510" class="btn-cta-o"><i class="fa fa-phone-alt"></i>+91 81080 62510</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="container-fluid bg-dark footer mt-0 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Our Office</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Office No 3, opp vision academy near Tayyaba Masjid, Kandivali, laljipada, Kandivali West, Mumbai, Maharashtra 400067</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a class="text-white" href="mailto:enquiry@singularwebtech.com">enquiry@singularwebtech.com</a></p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Quick Links</h4>
+                    <a class="btn btn-link" href="about.html">About Us</a>
+                    <a class="btn btn-link" href="contact.html">Contact Us</a>
+                    <a class="btn btn-link" href="work.html">Our Work</a>
+                    <a class="btn btn-link" href="terms-condition.html">Terms &amp; Condition</a>
+                    <a class="btn btn-link" href="suport.html">Support</a>
+                    <a class="btn btn-link" href="blogs.html">Blogs</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Our Services</h4>
+                    <a class="btn btn-link" href="web-designing.html">Web Designing</a>
+                    <a class="btn btn-link" href="website-development-for-businesses.html">Web Development</a>
+                    <a class="btn btn-link" href="google-business-profile-optimization-for-businesses.html">Google Business Profile</a>
+                    <a class="btn btn-link" href="google-ads-services-for-businesses.html">Google Ads</a>
+                    <a class="btn btn-link" href="meta-ads-services-for-businesses.html">Meta Ads</a>
+                    <a class="btn btn-link" href="seo-for-businesses.html">SEO</a>
+                    <a class="btn btn-link" href="domain-registration.html">Domain Registration</a>
+                    <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
+                    <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
+                    <a class="btn btn-link" href="payment-gateway.html">Payment Gateway</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Business Hours</h4>
+                    <p class="mb-1">Monday - Friday</p><h6 class="text-light">09:00 am - 07:00 pm</h6>
+                    <p class="mb-1">Saturday</p><h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1">Sunday</p><h6 class="text-light">Closed</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="fw-medium text-light" href="#">Singular Web-Tech</a>, All Right Reserved.</div>
+                <div class="col-md-6 text-center text-md-end">Designed By <a class="fw-medium text-light" href="#">Singular Web-Tech</a></div>
+            </div>
+        </div>
+    </div>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.querySelectorAll('.faq-q').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.closest('.faq-item');
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+    </script>
+</body>
+</html>
