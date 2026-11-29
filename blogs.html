@@ -1,626 +1,961 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
+  <head>
+    <meta charset="utf-8" />
     <title>Blogs & Industry Insights | Singular Web-Tech</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta
-        content="web development blog, local SEO tips, google ads guide, meta ads management, payment gateway integration, web hosting insights, domain registration guide"
-        name="keywords">
+      content="web development blog, local SEO tips, google ads guide, meta ads management, payment gateway integration, web hosting insights, domain registration guide"
+      name="keywords"
+    />
     <meta
-        content="Explore expert articles, in-depth guides, and actionable industry insights on Web Development, SEO, PPC Advertising, Hosting, and Digital Growth from Singular Web-Tech."
-        name="description">
+      content="Explore expert articles, in-depth guides, and actionable industry insights on Web Development, SEO, PPC Advertising, Hosting, and Digital Growth from Singular Web-Tech."
+      name="description"
+    />
 
     <!-- Open Graph / Social Sharing -->
-    <meta content="website" property="og:type">
-    <meta content="Singular Web-Tech" property="og:site_name">
-    <meta content="Blogs & Industry Insights | Singular Web-Tech" property="og:title">
+    <meta content="website" property="og:type" />
+    <meta content="Singular Web-Tech" property="og:site_name" />
     <meta
-        content="Explore expert articles, in-depth guides, and actionable industry insights on Web Development, SEO, PPC Advertising, Hosting, and Digital Growth from Singular Web-Tech."
-        property="og:description">
+      content="Blogs & Industry Insights | Singular Web-Tech"
+      property="og:title"
+    />
+    <meta
+      content="Explore expert articles, in-depth guides, and actionable industry insights on Web Development, SEO, PPC Advertising, Hosting, and Digital Growth from Singular Web-Tech."
+      property="og:description"
+    />
 
     <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
+    <link href="img/favicon.ico" rel="icon" />
 
     <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@500;700&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
 
     <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
 
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
-</head>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
 
-<body>
+  <body>
     <!-- Spinner Start -->
-    <div id="spinner"
-        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border text-primary"
+        role="status"
+        style="width: 3rem; height: 3rem"
+      ></div>
     </div>
     <!-- Spinner End -->
 
     <!-- Topbar Start -->
     <div class="container-fluid bg-dark-blue text-white d-none d-lg-flex">
-        <div class="container py-2">
-            <div class="d-flex align-items-center">
-                <a href="index.html">
-                    <h2 class="text-white fw-bold m-0">SINGULAR WEB-TECH</h2>
-                </a>
-                <div class="ms-auto d-flex align-items-center">
-                    <small class="ms-4"><i class="fa fa-envelope me-3"></i><a href="mailto:enquiry@singularwebtech.com"
-                            class="text-white">enquiry@singularwebtech.com</a></small>
-                    <small class="ms-4"><i class="fa fa-phone-alt me-3"></i><a class="text-white"
-                            href="tel:8108062510">+91 8108062510</a> / <a class="text-white"
-                            href="tel:8169144071">8169144071</a></small>
-                    <div class="ms-3 d-flex">
-                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" href=""><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" href=""><i
-                                class="fab fa-twitter"></i></a>
-                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" href=""><i
-                                class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
+      <div class="container py-2">
+        <div class="d-flex align-items-center">
+          <a href="index.html">
+            <h2 class="text-white fw-bold m-0">SINGULAR WEB-TECH</h2>
+          </a>
+          <div class="ms-auto d-flex align-items-center">
+            <small class="ms-4"
+              ><i class="fa fa-envelope me-3"></i
+              ><a href="mailto:enquiry@singularwebtech.com" class="text-white"
+                >enquiry@singularwebtech.com</a
+              ></small
+            >
+            <small class="ms-4"
+              ><i class="fa fa-phone-alt me-3"></i
+              ><a class="text-white" href="tel:8108062510">+91 8108062510</a> /
+              <a class="text-white" href="tel:8169144071">8169144071</a></small
+            >
+            <div class="ms-3 d-flex">
+              <a
+                class="btn btn-sm-square btn-light text-primary rounded-circle ms-2"
+                href=""
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                class="btn btn-sm-square btn-light text-primary rounded-circle ms-2"
+                href=""
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                class="btn btn-sm-square btn-light text-primary rounded-circle ms-2"
+                href=""
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
             </div>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Topbar End -->
 
     <!-- Navbar Start -->
     <div class="container-fluid bg-white sticky-top">
-        <div class="container">
-            <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
-                <a href="index.html" class="navbar-brand d-lg-none">
-                    <h1 class="fw-bold m-0">Singular Web-Tech</h1>
-                </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
-                    data-bs-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <div class="navbar-nav">
-                        <a href="index.html" class="nav-item d-none d-md-block">
-                            <img src="img/Logo_singular-final.png" class="navbar-brand" style="width: 50px;">
-                        </a>
-                        <a href="index.html" class="nav-item nav-link">Home</a>
-                        <a href="about.html" class="nav-item nav-link">About</a>
-                        <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Services</a>
-                            <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0 shadow">
-                                <a href="web-designing.html" class="dropdown-item">Web Designing</a>
-                                <a href="web-development.html" class="dropdown-item">Web Development</a>
-                                <a href="domain-registration.html" class="dropdown-item">Domain Registration</a>
-                                <a href="web-hosting.html" class="dropdown-item">Web Hosting</a>
-                                <a href="email-hosting.html" class="dropdown-item">Email Hosting</a>
-                                <a href="payment-gateway.html" class="dropdown-item">Payment Gateway</a>
-                                <a href="google-ads-services-for-businesses.html" class="dropdown-item">Google Ads</a>
-                                <a href="seo-for-businesses.html" class="dropdown-item">SEO</a>
-                            </div>
-                        </div>
-                        <a href="work.html" class="nav-item nav-link">Work</a>
-                        <a href="reviews.html" class="nav-item nav-link">Reviews</a>
-                        <a href="blogs.html" class="nav-item nav-link active">Blogs</a>
-                        <a href="contact.html" class="nav-item nav-link">Contact</a>
-                    </div>
-                    <div class="ms-auto d-none d-lg-block">
-                        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-2 px-3">Get A
-                            Quote</a>
-                    </div>
+      <div class="container">
+        <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
+          <a href="index.html" class="navbar-brand d-lg-none">
+            <h1 class="fw-bold m-0">Singular Web-Tech</h1>
+          </a>
+          <button
+            type="button"
+            class="navbar-toggler me-0"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav">
+              <a href="index.html" class="nav-item d-none d-md-block">
+                <img
+                  src="img/Logo_singular-final.png"
+                  class="navbar-brand"
+                  style="width: 50px"
+                />
+              </a>
+              <a href="index.html" class="nav-item nav-link">Home</a>
+              <a href="about.html" class="nav-item nav-link">About</a>
+              <div class="nav-item dropdown">
+                <a
+                  href="#"
+                  class="nav-link dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  >Services</a
+                >
+                <div
+                  class="dropdown-menu bg-light rounded-0 rounded-bottom m-0 shadow"
+                >
+                  <a href="web-designing.html" class="dropdown-item"
+                    >Web Designing</a
+                  >
+                  <a href="web-development.html" class="dropdown-item"
+                    >Web Development</a
+                  >
+                  <a href="domain-registration.html" class="dropdown-item"
+                    >Domain Registration</a
+                  >
+                  <a href="web-hosting.html" class="dropdown-item"
+                    >Web Hosting</a
+                  >
+                  <a href="email-hosting.html" class="dropdown-item"
+                    >Email Hosting</a
+                  >
+                  <a href="payment-gateway.html" class="dropdown-item"
+                    >Payment Gateway</a
+                  >
+                  <a
+                    href="google-ads-services-for-businesses.html"
+                    class="dropdown-item"
+                    >Google Ads</a
+                  >
+                  <a href="seo-for-businesses.html" class="dropdown-item"
+                    >SEO</a
+                  >
                 </div>
-            </nav>
-        </div>
+              </div>
+              <a href="work.html" class="nav-item nav-link">Work</a>
+              <a href="reviews.html" class="nav-item nav-link">Reviews</a>
+              <a href="blogs.html" class="nav-item nav-link active">Blogs</a>
+              <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <div class="ms-auto d-none d-lg-block">
+              <a
+                href="#getQuote"
+                data-bs-toggle="modal"
+                class="btn btn-primary rounded-pill py-2 px-3"
+                >Get Free Consultation</a
+              >
+            </div>
+          </div>
+        </nav>
+      </div>
     </div>
     <!-- Navbar End -->
 
     <!-- Get A Quote Modal Start -->
-    <div class="modal fade" id="getQuote" tabindex="-1" aria-labelledby="getQuoteLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="getQuoteLabel">Request a Free Quote</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    <div
+      class="modal fade"
+      id="getQuote"
+      tabindex="-1"
+      aria-labelledby="getQuoteLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="getQuoteLabel">Request a Free Quote</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <form>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-floating">
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="mname"
+                      placeholder="Your Name"
+                      required
+                    />
+                    <label for="mname">Your Name</label>
+                  </div>
                 </div>
-                <div class="modal-body p-4">
-                    <form>
-                        <div class="row g-3">
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="mname" placeholder="Your Name" required>
-                                    <label for="mname">Your Name</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control" id="memail" placeholder="Your Email"
-                                        required>
-                                    <label for="memail">Your Email</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="tel" class="form-control" id="mmobile" placeholder="Your Mobile">
-                                    <label for="mmobile">Your Mobile</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <select class="form-select" id="mservice">
-                                        <option selected>Web Designing</option>
-                                        <option value="Web Development">Web Development</option>
-                                        <option value="Domain Registration">Domain Registration</option>
-                                        <option value="Web Hosting">Web Hosting</option>
-                                        <option value="Email Hosting">Email Hosting</option>
-                                        <option value="Payment Gateway">Payment Gateway</option>
-                                        <option value="Google Ads">Google Ads</option>
-                                        <option value="SEO">SEO</option>
-                                    </select>
-                                    <label for="mservice">Choose Service</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control" placeholder="Leave a message here" id="mmessage"
-                                        style="height: 100px"></textarea>
-                                    <label for="mmessage">Project Details</label>
-                                </div>
-                            </div>
-                            <div class="col-12 text-center">
-                                <button class="btn btn-primary w-100 py-3" type="submit">Submit Request</button>
-                            </div>
-                        </div>
-                    </form>
+                <div class="col-sm-6">
+                  <div class="form-floating">
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="memail"
+                      placeholder="Your Email"
+                      required
+                    />
+                    <label for="memail">Your Email</label>
+                  </div>
                 </div>
-            </div>
+                <div class="col-sm-6">
+                  <div class="form-floating">
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="mmobile"
+                      placeholder="Your Mobile"
+                    />
+                    <label for="mmobile">Your Mobile</label>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-floating">
+                    <select class="form-select" id="mservice">
+                      <option selected>Web Designing</option>
+                      <option value="Web Development">Web Development</option>
+                      <option value="Domain Registration">
+                        Domain Registration
+                      </option>
+                      <option value="Web Hosting">Web Hosting</option>
+                      <option value="Email Hosting">Email Hosting</option>
+                      <option value="Payment Gateway">Payment Gateway</option>
+                      <option value="Google Ads">Google Ads</option>
+                      <option value="SEO">SEO</option>
+                    </select>
+                    <label for="mservice">Choose Service</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea
+                      class="form-control"
+                      placeholder="Leave a message here"
+                      id="mmessage"
+                      style="height: 100px"
+                    ></textarea>
+                    <label for="mmessage">Project Details</label>
+                  </div>
+                </div>
+                <div class="col-12 text-center">
+                  <button class="btn btn-primary w-100 py-3" type="submit">
+                    Submit Request
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Get A Quote Modal End -->
 
     <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5">
-            <h1 class="display-3 text-white mb-3 animated slideInDown">Blogs &amp; Insights</h1>
-            <p class="lead text-white-50 mx-auto mb-4" style="max-width: 700px;">
-                Proven strategies, practical guides, and in-depth articles to help your business build high-performing
-                websites and dominate digital marketing.
-            </p>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#" class="text-white-50">Pages</a></li>
-                    <li class="breadcrumb-item text-white active" aria-current="page">Blogs</li>
-                </ol>
-            </nav>
-        </div>
+    <div
+      class="container-fluid page-header py-5 mb-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container text-center py-5">
+        <h1 class="display-3 text-white mb-3 animated slideInDown">
+          Blogs &amp; Insights
+        </h1>
+        <p class="lead text-white-50 mx-auto mb-4" style="max-width: 700px">
+          Proven strategies, practical guides, and in-depth articles to help
+          your business build high-performing websites and dominate digital
+          marketing.
+        </p>
+        <nav aria-label="breadcrumb animated slideInDown">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item">
+              <a href="index.html" class="text-white-50">Home</a>
+            </li>
+            <li class="breadcrumb-item">
+              <a href="#" class="text-white-50">Pages</a>
+            </li>
+            <li class="breadcrumb-item text-white active" aria-current="page">
+              Blogs
+            </li>
+          </ol>
+        </nav>
+      </div>
     </div>
     <!-- Page Header End -->
 
     <!-- Filter & Search Section Start -->
     <div class="container-xxl py-3">
-        <div class="container">
-            <div class="row align-items-center mb-4 g-3">
-                <div class="col-lg-8">
-                    <div class="d-flex flex-wrap align-items-center gap-1" id="blogFilters">
-                        <button class="blog-filter-btn active" data-filter="all">All Articles (8)</button>
-                        <button class="blog-filter-btn" data-filter="web-dev">Web Development</button>
-                        <button class="blog-filter-btn" data-filter="local-seo">Local SEO &amp; GBP</button>
-                        <button class="blog-filter-btn" data-filter="google-ads">Google Ads</button>
-                        <button class="blog-filter-btn" data-filter="meta-ads">Meta Ads</button>
-                        <button class="blog-filter-btn" data-filter="seo">SEO &amp; AI Search</button>
-                        <button class="blog-filter-btn" data-filter="payment-gateway">Payment Gateways</button>
-                        <button class="blog-filter-btn" data-filter="hosting">Web Hosting</button>
-                        <button class="blog-filter-btn" data-filter="domain">Domain Registration</button>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="position-relative">
-                        <i class="bi bi-search blog-search-icon"></i>
-                        <input type="text" id="blogSearch" class="form-control blog-search-box"
-                            placeholder="Search guides &amp; articles...">
-                    </div>
-                </div>
+      <div class="container">
+        <div class="row align-items-center mb-4 g-3">
+          <div class="col-lg-8">
+            <div
+              class="d-flex flex-wrap align-items-center gap-1"
+              id="blogFilters"
+            >
+              <button class="blog-filter-btn active" data-filter="all">
+                All Articles (8)
+              </button>
+              <button class="blog-filter-btn" data-filter="web-dev">
+                Web Development
+              </button>
+              <button class="blog-filter-btn" data-filter="local-seo">
+                Local SEO &amp; GBP
+              </button>
+              <button class="blog-filter-btn" data-filter="google-ads">
+                Google Ads
+              </button>
+              <button class="blog-filter-btn" data-filter="meta-ads">
+                Meta Ads
+              </button>
+              <button class="blog-filter-btn" data-filter="seo">
+                SEO &amp; AI Search
+              </button>
+              <button class="blog-filter-btn" data-filter="payment-gateway">
+                Payment Gateways
+              </button>
+              <button class="blog-filter-btn" data-filter="hosting">
+                Web Hosting
+              </button>
+              <button class="blog-filter-btn" data-filter="domain">
+                Domain Registration
+              </button>
             </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="position-relative">
+              <i class="bi bi-search blog-search-icon"></i>
+              <input
+                type="text"
+                id="blogSearch"
+                class="form-control blog-search-box"
+                placeholder="Search guides &amp; articles..."
+              />
+            </div>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Filter & Search Section End -->
 
     <!-- Blogs Grid Start -->
     <div class="container-xxl py-4">
-        <div class="container">
-            <div class="row g-4" id="blogGrid">
-
-                <!-- Blog Post 1: Website Development Services -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="web-dev">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/project-1.jpg"
-                                alt="Website Development Services That Turn Visitors Into Customers">
-                            <span class="blog-badge">Web Development</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>8 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="website-development-services.html">Website Development Services That Turn
-                                    Visitors Into Customers</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Why a website that simply looks attractive is no longer enough. Explore how conversion
-                                hierarchy, Core Web Vitals speed optimization, mobile-first design, and robust CMS
-                                frameworks transform passive visitors into paying clients.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="website-development-services.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-eye me-1"></i>In-Depth Guide</span>
-                            </div>
-                        </div>
-                    </div>
+      <div class="container">
+        <div class="row g-4" id="blogGrid">
+          <!-- Blog Post 1: Website Development Services -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="web-dev">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.1s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/webdevelopment.png"
+                  alt="Website Development Services"
+                />
+                <span class="blog-badge">Web Development</span>
+                <!-- <span class="blog-read-time"><i class="bi bi-clock me-1"></i>8 min read</span> -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
                 </div>
-
-                <!-- Blog Post 2: Google Business Profile Optimization -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="local-seo">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/project-2.jpg"
-                                alt="Google Business Profile Optimization to Improve Local Search Visibility">
-                            <span class="blog-badge">Local SEO</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>7 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="google-business-profile-optimization-for-businesses.html">Google Business
-                                    Profile Optimization to Improve Local Search Visibility</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Master the Google Maps 3-Pack and capture high-intent 'near me' local searches. Discover
-                                our complete blueprint covering primary category selection, NAP citation consistency,
-                                review generation, and weekly geo-tagged updates.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="google-business-profile-optimization-for-businesses.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-geo-alt me-1"></i>Local Strategy</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 3: Google Ads Management Services -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="google-ads">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/project-3.jpg"
-                                alt="Google Ads Management Services Focused on Measurable Business Results">
-                            <span class="blog-badge">Google Ads &amp; PPC</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>9 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="google-ads-services-for-businesses.html">Google Ads Management Services Focused
-                                    on Measurable Business Results</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Stop burning your marketing budget on unqualified clicks. Learn how single-theme ad
-                                groups, aggressive negative keyword sculpting, conversion-optimized landing pages, and
-                                smart bidding deliver positive ROI.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="google-ads-services-for-businesses.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-graph-up me-1"></i>PPC Framework</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 4: Meta Ads Management -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="meta-ads">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/project-4.jpg"
-                                alt="Meta Ads Management That Turns Paid Reach Into Leads & Sales">
-                            <span class="blog-badge">Meta Ads (FB/IG)</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>8 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="meta-ads-services-for-businesses.html">Meta Ads Management That Turns Paid
-                                    Reach Into Leads &amp; Sales</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                The proven growth blueprint for Facebook and Instagram advertising: continuous creative
-                                testing cycles, high-intent audience lookalikes, Meta Conversions API (CAPI) server
-                                tracking, and multi-stage retargeting.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="meta-ads-services-for-businesses.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-share me-1"></i>Social Ads</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 5: SEO Services -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="seo">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/carousel-1.jpg"
-                                alt="SEO Services That Grow Organic Search and AI Search Visibility">
-                            <span class="blog-badge">Search Engine SEO</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>10 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="seo-for-businesses.html">SEO Services That Grow Organic Search and AI Search
-                                    Visibility</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Build compounding organic traffic that withstands algorithmic updates. Learn modern
-                                technical SEO, Core Web Vitals optimization, topical authority clustering, and Answer
-                                Engine Optimization (AEO) for Google AI Overviews.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="seo-for-businesses.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-search me-1"></i>Organic SEO</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 6: Payment Gateway Integration -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="payment-gateway">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/carousel-2.jpeg"
-                                alt="Payment Gateway Integration for Websites & Ecommerce Businesses">
-                            <span class="blog-badge">Fintech &amp; Payments</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>7 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="payment-gateway-integration-services.html">Payment Gateway Integration for
-                                    Websites &amp; Ecommerce Businesses</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Eliminate checkout abandonment with robust payment gateway solutions. Integrate
-                                Razorpay, Cashfree, Stripe, and CCAvenue supporting instant UPI QR, cards, net banking,
-                                automated webhooks, and international currencies.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="payment-gateway-integration-services.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-credit-card me-1"></i>Fintech
-                                    Guide</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 7: Web Hosting Services -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="hosting">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/carousel-3.jpeg"
-                                alt="Business Web Hosting Designed for Speed, Security & Reliability">
-                            <span class="blog-badge">Cloud &amp; Hosting</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>8 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="web-hosting-services.html">Business Web Hosting Designed for Speed, Security
-                                    &amp; Reliability</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Understand why budget shared hosting sabotages conversion rates and search rankings.
-                                Deep dive into NVMe SSD storage, HTTP/3 networking, automated daily snapshots, free SSL
-                                certificates, and 99.9% uptime architectures.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="web-hosting-services.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i
-                                        class="bi bi-hdd-network me-1"></i>Infrastructure</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blog Post 8: Domain Registration Services -->
-                <div class="col-lg-4 col-md-6 blog-item" data-category="domain">
-                    <div class="blog-card h-100 shadow-sm wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="blog-img-wrapper">
-                            <img src="img/about.jpg"
-                                alt="Domain Registration for Your Business Website: Identity & Best Practices">
-                            <span class="blog-badge">Domain Strategy</span>
-                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>6 min read</span>
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-meta">
-                                <span><i class="bi bi-person-fill"></i>Singular Web-Tech</span>
-                                <span><i class="bi bi-calendar3"></i>Nov 2026</span>
-                            </div>
-                            <h3 class="blog-title">
-                                <a href="domain-registration-services.html">Domain Registration for Your Business
-                                    Website: Identity &amp; Best Practices</a>
-                            </h3>
-                            <p class="blog-excerpt">
-                                Your domain name is your brand's permanent digital address. Uncover actionable
-                                guidelines for selecting brandable names, evaluating .com vs .in extensions, securing
-                                WHOIS privacy, and locking down DNS records.
-                            </p>
-                            <div class="blog-card-footer">
-                                <a href="domain-registration-services.html" class="blog-btn">
-                                    Read Full Article <i class="bi bi-arrow-right"></i>
-                                </a>
-                                <span class="text-muted small"><i class="bi bi-globe me-1"></i>Identity &amp; DNS</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- No Results Message -->
-            <div id="noResults" class="text-center py-5 d-none">
-                <i class="bi bi-search display-3 text-muted mb-3 d-block"></i>
-                <h4 class="text-dark">No Articles Found</h4>
-                <p class="text-muted">Try searching with a different keyword or selecting a different category filter.
+                <h3 class="blog-title">
+                  <a href="website-development-for-businesses.html"
+                    >Website Development Services</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we build fast, secure, and SEO-ready
+                  websites designed to grow your business. Whether you need a
+                  custom web application, a lead-generation site, or a scalable
+                  ecommerce platform, our Mumbai-based development team delivers
+                  tailored solutions that align with your business goals and
+                  convert visitors into loyal customers.
                 </p>
-                <button class="btn btn-outline-primary rounded-pill px-4" onclick="resetBlogFilters()">View All
-                    Articles</button>
+                <div class="blog-card-footer">
+                  <a
+                    href="website-development-for-businesses.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-eye me-1"></i>In-Depth Guide</span
+                  >
+                </div>
+              </div>
             </div>
+          </div>
+
+          <!-- Blog Post 2: Google Business Profile Optimization -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="local-seo">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.2s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/gbp.png"
+                  alt="Google Business Profile Optimization to Improve Local Search Visibility"
+                />
+                <span class="blog-badge">Google Business</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>7 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a
+                    href="google-business-profile-optimization-for-businesses.html"
+                    >Google Business Profile Optimization</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we optimize your Google Business Profile
+                  (formerly Google My Business) to help your company appear
+                  prominently in local search results and Google Maps. We ensure
+                  your business information is accurate, engaging, and fully
+                  optimized to attract nearby customers who are actively
+                  searching for your products or services in Mumbai and across
+                  India.
+                </p>
+                <div class="blog-card-footer">
+                  <a
+                    href="google-business-profile-optimization-for-businesses.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-geo-alt me-1"></i>Local Strategy</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 3: Google Ads Management Services -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="google-ads">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.3s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/googleAds.png"
+                  alt="Google Ads Management Services Focused on Measurable Business Results"
+                />
+                <span class="blog-badge">Google Ads</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>9 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="google-ads-services-for-businesses.html"
+                    >Google Ads Management Services</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we manage end-to-end Google Ads
+                  campaigns designed to generate qualified leads and sales, not
+                  just clicks. As a dedicated PPC agency, we combine strategic
+                  keyword targeting, compelling ad copy, and rigorous conversion
+                  tracking to ensure every rupee of your ad spend contributes
+                  directly to your business growth.
+                </p>
+                <div class="blog-card-footer">
+                  <a
+                    href="google-ads-services-for-businesses.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-graph-up me-1"></i>PPC Framework</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 4: Meta Ads Management -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="meta-ads">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.1s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/metaAds.png"
+                  alt="Meta Ads Management That Turns Paid Reach Into Leads & Sales"
+                />
+                <span class="blog-badge">Meta Ads (FB/IG)</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>8 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="meta-ads-services-for-businesses.html"
+                    >Meta Ads Management (Facebook & Instagram)</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we manage end-to-end Facebook and
+                  Instagram advertising campaigns designed to stop the scroll
+                  and drive measurable business growth. From thumb-stopping
+                  video creatives to precise audience targeting and advanced
+                  conversion tracking, we turn your Meta ad spend into qualified
+                  leads and ecommerce sales.
+                </p>
+                <div class="blog-card-footer">
+                  <a
+                    href="meta-ads-services-for-businesses.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-share me-1"></i>Social Ads</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 5: SEO Services -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="seo">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.2s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/seo.png"
+                  alt="SEO Services That Grow Organic Search and AI Search Visibility"
+                />
+                <span class="blog-badge">Search Engine SEO</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>10 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="seo-for-businesses.html">SEO Services</a>
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we provide comprehensive SEO services
+                  designed to capture traffic across both traditional search
+                  results and modern generative AI features. We move beyond
+                  outdated keyword stuffing to build topically authoritative,
+                  technically flawless, and AI-optimized websites that rank
+                  higher, earn AI citations, and drive measurable business
+                  growth.
+                </p>
+                <div class="blog-card-footer">
+                  <a href="seo-for-businesses.html" class="blog-btn">
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-search me-1"></i>Organic SEO</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 6: Payment Gateway Integration -->
+          <div
+            class="col-lg-4 col-md-6 blog-item"
+            data-category="payment-gateway"
+          >
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.3s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/paymentGateway.png"
+                  alt="Payment Gateway Integration for Websites & Ecommerce Businesses"
+                />
+                <span class="blog-badge">Fintech &amp; Payments</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>7 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="payment-gateway-integration-services.html"
+                    >Payment Gateway Integration Services</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we provide secure, seamless payment
+                  gateway integration for websites and ecommerce platforms.
+                  Whether you need Razorpay, PayU, Cashfree, or direct UPI
+                  integration, our developers ensure a frictionless checkout
+                  experience, robust security, and flawless transaction handling
+                  so you can get paid faster and reduce cart abandonment.
+                </p>
+                <div class="blog-card-footer">
+                  <a
+                    href="payment-gateway-integration-services.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-credit-card me-1"></i>Fintech Guide</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 7: Web Hosting Services -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="hosting">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.1s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/webhostingservices.png"
+                  alt="Business Web Hosting Designed for Speed, Security & Reliability"
+                />
+                <span class="blog-badge">Cloud &amp; Hosting</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>8 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="web-hosting-services-for-businesses.html"
+                    >Web Hosting Services</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we provide premium, fully managed web
+                  hosting services built specifically for business websites. We
+                  combine enterprise-grade server infrastructure with proactive
+                  monitoring, daily backups, and expert technical support to
+                  ensure your website stays fast, secure, and online 24/7, so
+                  you can focus on growing your business.
+                </p>
+                <div class="blog-card-footer">
+                  <a
+                    href="web-hosting-services-for-businesses.html"
+                    class="blog-btn"
+                  >
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-hdd-network me-1"></i>Infrastructure</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Post 8: Domain Registration Services -->
+          <div class="col-lg-4 col-md-6 blog-item" data-category="domain">
+            <div
+              class="blog-card h-100 shadow-sm wow fadeInUp"
+              data-wow-delay="0.2s"
+            >
+              <div class="blog-img-wrapper">
+                <img
+                  src="img/blog/domainregistration.png"
+                  alt="Domain Registration for Your Business Website: Identity & Best Practices"
+                />
+                <span class="blog-badge">Domain Strategy</span>
+                <!-- <span class="blog-read-time"
+                  ><i class="bi bi-clock me-1"></i>6 min read</span
+                > -->
+              </div>
+              <div class="blog-card-body">
+                <div class="blog-meta">
+                  <span
+                    ><i class="bi bi-person-fill"></i>Singular Web-Tech</span
+                  >
+                  <span><i class="bi bi-calendar3"></i>Nov 2026</span>
+                </div>
+                <h3 class="blog-title">
+                  <a href="domain-registration-for-businesses.html"
+                    >Domain Registration Services</a
+                  >
+                </h3>
+                <p class="blog-excerpt">
+                  At Singular Web Tech, we provide fast, secure, and hassle-free
+                  domain registration services to help you claim your brand’s
+                  online identity. Whether you need a global .com, a localized
+                  .in, or an industry-specific extension, we handle the entire
+                  registration, DNS configuration, and renewal process so you
+                  can focus on building your business without technical
+                  headaches.
+                </p>
+                <div class="blog-card-footer">
+                  <a href="domain-registration-for-businesses.html" class="blog-btn">
+                    Read Full Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <span class="text-muted small"
+                    ><i class="bi bi-globe me-1"></i>Identity &amp; DNS</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="text-center py-5 d-none">
+          <i class="bi bi-search display-3 text-muted mb-3 d-block"></i>
+          <h4 class="text-dark">No Articles Found</h4>
+          <p class="text-muted">
+            Try searching with a different keyword or selecting a different
+            category filter.
+          </p>
+          <button
+            class="btn btn-outline-primary rounded-pill px-4"
+            onclick="resetBlogFilters()"
+          >
+            View All Articles
+          </button>
+        </div>
+      </div>
     </div>
     <!-- Blogs Grid End -->
 
     <!-- Call to Action Banner Start -->
     <div class="container-xxl py-5">
-        <div class="container">
-            <div class="cta-banner rounded-4 p-5 text-center text-white wow fadeInUp" data-wow-delay="0.1s"
-                style="background: linear-gradient(135deg, #1c2035 0%, #2e0854 100%);">
-                <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">Transform Your Business</span>
-                <h2 class="display-6 text-white mb-3">Need Help Implementing These Growth Strategies?</h2>
-                <p class="lead text-white-50 mx-auto mb-4" style="max-width: 650px;">
-                    Whether you need a brand-new high-converting website, an aggressive Google/Meta Ads campaign, or an
-                    end-to-end SEO overhaul — Singular Web-Tech is here to help.
-                </p>
-                <div class="d-flex justify-content-center flex-wrap gap-3">
-                    <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-3 px-5">Get Free
-                        Consultation</a>
-                    <a href="tel:8108062510" class="btn btn-outline-light rounded-pill py-3 px-4"><i
-                            class="fa fa-phone-alt me-2"></i>+91 8108062510</a>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="cta-banner rounded-4 p-5 text-center text-white wow fadeInUp"
+          data-wow-delay="0.1s"
+          style="background: linear-gradient(135deg, #1c2035 0%, #2e0854 100%)"
+        >
+          <span class="badge bg-primary px-3 py-2 rounded-pill mb-3"
+            >Transform Your Business</span
+          >
+          <h2 class="display-6 text-white mb-3">
+            Need Help Implementing These Growth Strategies?
+          </h2>
+          <p class="lead text-white-50 mx-auto mb-4" style="max-width: 650px">
+            Whether you need a brand-new high-converting website, an aggressive
+            Google/Meta Ads campaign, or an end-to-end SEO overhaul — Singular
+            Web-Tech is here to help.
+          </p>
+          <div class="d-flex justify-content-center flex-wrap gap-3">
+            <a
+              href="#getQuote"
+              data-bs-toggle="modal"
+              class="btn btn-primary rounded-pill py-3 px-5"
+              >Get Free Consultation</a
+            >
+            <a
+              href="tel:8108062510"
+              class="btn btn-outline-light rounded-pill py-3 px-4"
+              ><i class="fa fa-phone-alt me-2"></i>+91 8108062510</a
+            >
+          </div>
         </div>
+      </div>
     </div>
     <!-- Call to Action Banner End -->
 
     <!-- Footer Start -->
-    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Our Office</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Office No 3, opp vision academy near
-                        Tayyaba Masjid, Kandivali, laljipada, Kandivali West, Mumbai, Maharashtra 400067</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a class="text-white" href="tel:8108062510">+91
-                            8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a class="text-white"
-                            href="mailto:enquiry@singularwebtech.com">enquiry@singularwebtech.com</a></p>
-                    <div class="d-flex pt-3">
-                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i
-                                class="fab fa-twitter"></i></a>
-                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i
-                                class="fab fa-youtube"></i></a>
-                        <a class="btn btn-square btn-light rounded-circle me-2" href=""><i
-                                class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Quick Links</h4>
-                    <a class="btn btn-link" href="about.html">About Us</a>
-                    <a class="btn btn-link" href="contact.html">Contact Us</a>
-                    <a class="btn btn-link" href="work.html">Our Work</a>
-                    <a class="btn btn-link" href="terms-condition.html">Terms &amp; Condition</a>
-                    <a class="btn btn-link" href="suport.html">Support</a>
-                    <a class="btn btn-link" href="blogs.html">Blogs</a>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Our Services</h4>
-                    <a class="btn btn-link" href="web-designing.html">Web Designing</a>
-                    <a class="btn btn-link" href="web-development.html">Web Development</a>
-                    <a class="btn btn-link" href="domain-registration.html">Domain Registration</a>
-                    <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
-                    <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
-                    <a class="btn btn-link" href="payment-gateway.html">Payment Gateway</a>
-                    <a class="btn btn-link" href="google-ads-services-for-businesses.html">Google Ads</a>
-                    <a class="btn btn-link" href="seo-for-businesses.html">SEO</a>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Business Hours</h4>
-                    <p class="mb-1">Monday - Friday</p>
-                    <h6 class="text-light">09:00 am - 07:00 pm</h6>
-                    <p class="mb-1">Saturday</p>
-                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
-                    <p class="mb-1">Sunday</p>
-                    <h6 class="text-light">Closed</h6>
-                </div>
+    <div
+      class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Our Office</h4>
+            <p class="mb-2">
+              <i class="fa fa-map-marker-alt me-3"></i>Office No 3, opp vision
+              academy near Tayyaba Masjid, Kandivali, laljipada, Kandivali West,
+              Mumbai, Maharashtra 400067
+            </p>
+            <p class="mb-2">
+              <i class="fa fa-phone-alt me-3"></i
+              ><a class="text-white" href="tel:8108062510">+91 8108062510</a> /
+              <a class="text-white" href="tel:8169144071">8169144071</a>
+            </p>
+            <p class="mb-2">
+              <i class="fa fa-envelope me-3"></i
+              ><a class="text-white" href="mailto:enquiry@singularwebtech.com"
+                >enquiry@singularwebtech.com</a
+              >
+            </p>
+            <div class="d-flex pt-3">
+              <a class="btn btn-square btn-light rounded-circle me-2" href=""
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a class="btn btn-square btn-light rounded-circle me-2" href=""
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a class="btn btn-square btn-light rounded-circle me-2" href=""
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a class="btn btn-square btn-light rounded-circle me-2" href=""
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
             </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Quick Links</h4>
+            <a class="btn btn-link" href="about.html">About Us</a>
+            <a class="btn btn-link" href="contact.html">Contact Us</a>
+            <a class="btn btn-link" href="work.html">Our Work</a>
+            <a class="btn btn-link" href="terms-condition.html"
+              >Terms &amp; Condition</a
+            >
+            <a class="btn btn-link" href="suport.html">Support</a>
+            <a class="btn btn-link" href="blogs.html">Blogs</a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Our Services</h4>
+            <a class="btn btn-link" href="web-designing.html">Web Designing</a>
+            <a class="btn btn-link" href="web-development.html"
+              >Web Development</a
+            >
+            <a class="btn btn-link" href="domain-registration.html"
+              >Domain Registration</a
+            >
+            <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
+            <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
+            <a class="btn btn-link" href="payment-gateway.html"
+              >Payment Gateway</a
+            >
+            <a
+              class="btn btn-link"
+              href="google-ads-services-for-businesses.html"
+              >Google Ads</a
+            >
+            <a class="btn btn-link" href="seo-for-businesses.html">SEO</a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Business Hours</h4>
+            <p class="mb-1">Monday - Friday</p>
+            <h6 class="text-light">09:00 am - 07:00 pm</h6>
+            <p class="mb-1">Saturday</p>
+            <h6 class="text-light">09:00 am - 12:00 pm</h6>
+            <p class="mb-1">Sunday</p>
+            <h6 class="text-light">Closed</h6>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Footer End -->
 
     <!-- Copyright Start -->
     <div class="container-fluid copyright py-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    &copy; <a class="fw-medium text-light" href="#">Singular Web-Tech</a>, All Right Reserved.
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    Designed By <a class="fw-medium text-light" href="#">Singular Web-Tech</a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+            &copy;
+            <a class="fw-medium text-light" href="#">Singular Web-Tech</a>, All
+            Right Reserved.
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            Designed By
+            <a class="fw-medium text-light" href="#">Singular Web-Tech</a>
+          </div>
         </div>
+      </div>
     </div>
     <!-- Copyright End -->
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
-            class="bi bi-arrow-up"></i></a>
+    <a
+      href="#"
+      class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"
+      ><i class="bi bi-arrow-up"></i
+    ></a>
 
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
@@ -636,65 +971,66 @@
 
     <!-- Interactive Blog Filtering Script -->
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const filterButtons = document.querySelectorAll('.blog-filter-btn');
-            const searchInput = document.getElementById('blogSearch');
-            const blogItems = document.querySelectorAll('.blog-item');
-            const noResults = document.getElementById('noResults');
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".blog-filter-btn");
+        const searchInput = document.getElementById("blogSearch");
+        const blogItems = document.querySelectorAll(".blog-item");
+        const noResults = document.getElementById("noResults");
 
-            let currentCategory = 'all';
-            let currentSearch = '';
+        let currentCategory = "all";
+        let currentSearch = "";
 
-            function filterPosts() {
-                let visibleCount = 0;
-                blogItems.forEach(item => {
-                    const category = item.getAttribute('data-category');
-                    const text = item.textContent.toLowerCase();
-                    const matchesCategory = (currentCategory === 'all' || category === currentCategory);
-                    const matchesSearch = (currentSearch === '' || text.includes(currentSearch));
+        function filterPosts() {
+          let visibleCount = 0;
+          blogItems.forEach((item) => {
+            const category = item.getAttribute("data-category");
+            const text = item.textContent.toLowerCase();
+            const matchesCategory =
+              currentCategory === "all" || category === currentCategory;
+            const matchesSearch =
+              currentSearch === "" || text.includes(currentSearch);
 
-                    if (matchesCategory && matchesSearch) {
-                        item.style.display = '';
-                        visibleCount++;
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-
-                if (visibleCount === 0) {
-                    noResults.classList.remove('d-none');
-                } else {
-                    noResults.classList.add('d-none');
-                }
+            if (matchesCategory && matchesSearch) {
+              item.style.display = "";
+              visibleCount++;
+            } else {
+              item.style.display = "none";
             }
+          });
 
-            filterButtons.forEach(btn => {
-                btn.addEventListener('click', function () {
-                    filterButtons.forEach(b => b.classList.remove('active'));
-                    this.classList.add('active');
-                    currentCategory = this.getAttribute('data-filter');
-                    filterPosts();
-                });
-            });
+          if (visibleCount === 0) {
+            noResults.classList.remove("d-none");
+          } else {
+            noResults.classList.add("d-none");
+          }
+        }
 
-            if (searchInput) {
-                searchInput.addEventListener('input', function () {
-                    currentSearch = this.value.trim().toLowerCase();
-                    filterPosts();
-                });
-            }
-
-            window.resetBlogFilters = function () {
-                filterButtons.forEach(b => b.classList.remove('active'));
-                const allBtn = document.querySelector('[data-filter="all"]');
-                if (allBtn) allBtn.classList.add('active');
-                if (searchInput) searchInput.value = '';
-                currentCategory = 'all';
-                currentSearch = '';
-                filterPosts();
-            };
+        filterButtons.forEach((btn) => {
+          btn.addEventListener("click", function () {
+            filterButtons.forEach((b) => b.classList.remove("active"));
+            this.classList.add("active");
+            currentCategory = this.getAttribute("data-filter");
+            filterPosts();
+          });
         });
-    </script>
-</body>
 
+        if (searchInput) {
+          searchInput.addEventListener("input", function () {
+            currentSearch = this.value.trim().toLowerCase();
+            filterPosts();
+          });
+        }
+
+        window.resetBlogFilters = function () {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          const allBtn = document.querySelector('[data-filter="all"]');
+          if (allBtn) allBtn.classList.add("active");
+          if (searchInput) searchInput.value = "";
+          currentCategory = "all";
+          currentSearch = "";
+          filterPosts();
+        };
+      });
+    </script>
+  </body>
 </html>
