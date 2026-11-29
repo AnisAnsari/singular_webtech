@@ -1,93 +1,373 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Domain Registration | Buy .COM, .IN & Business Domains | Singular Web Tech</title>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta content="Domain Registration Services, Singular Web Tech, web agency Mumbai, digital marketing India" name="keywords">
-  <meta content="Secure your brand's online identity with Singular Web Tech. We provide fast, reliable domain registration services for .com, .in, and business domains, complete with DNS management and privacy protection." name="description">
+    <meta charset="utf-8">
+    <title>Domain Registration | Buy .COM, .IN &amp; Business Domains | Singular Web Tech</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="domain registration India, buy .com .in domain, business domain name registration, domain transfer and renewal, WHOIS privacy protection, Singular Web Tech" name="keywords">
+    <meta content="Secure your brand's online identity with Singular Web Tech. We provide fast, reliable domain registration services for .com, .in, and business domains, complete with DNS management and privacy protection." name="description">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Singular Web-Tech">
+    <meta property="og:title" content="Domain Registration | Buy .COM, .IN &amp; Business Domains | Singular Web Tech">
+    <meta property="og:description" content="Secure your brand's online identity with Singular Web Tech. We provide fast, reliable domain registration services for .com, .in, and business domains, complete with DNS management and privacy protection.">
+    <link rel="canonical" href="https://www.singularwebtech.com/domain-registration-for-businesses/">
 
-  <!-- Open Graph / Social Sharing -->
-  <meta content="website" property="og:type">
-  <meta content="Singular Web-Tech" property="og:site_name">
-  <meta content="Domain Registration | Buy .COM, .IN & Business Domains | Singular Web Tech" property="og:title">
-  <meta content="Secure your brand's online identity with Singular Web Tech. We provide fast, reliable domain registration services for .com, .in, and business domains, complete with DNS management and privacy protection." property="og:description">
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
 
-  <!-- Favicon -->
-  <link href="img/favicon.ico" rel="icon">
+    <style>
+        :root {
+            --p1: #4C3BCF;
+            --p2: #22D3EE;
+            --dark: #121433;
+            --bg: #F1F2FB;
+            --bg-sky: #F3F1FE;
+            --grad: linear-gradient(135deg, #4C3BCF 0%, #22D3EE 100%);
+        }
 
-  <!-- Google Web Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
+        /* ---- HERO ---- */
+        .pg-hero {
+            background: linear-gradient(135deg, #0E1030 0%, #1B1F5C 45%, #4C3BCF 78%, #22D3EE 100%);
+            padding: 90px 0 70px;
+            position: relative;
+            overflow: hidden;
+        }
+        .pg-hero::before {
+            content: "";
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 10% 50%, rgba(255,255,255,0.05) 0%, transparent 50%),
+                        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='1'/%3E%3C/svg%3E") repeat;
+            pointer-events: none;
+        }
+        .hero-pill {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+            backdrop-filter: blur(8px);
+            color: #fff; font-size: 0.78rem; font-weight: 700;
+            letter-spacing: 1.5px; text-transform: uppercase;
+            padding: 7px 18px; border-radius: 50px; margin-bottom: 20px;
+        }
+        .hero-pill::before { content: ""; width: 6px; height: 6px; background: #22D3EE; border-radius: 50%; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(1.4)} }
+        .pg-hero h1 {
+            font-size: clamp(1.9rem, 4.2vw, 3rem);
+            font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 20px;
+        }
+        .pg-hero .lead-text { font-size: 1.03rem; color: rgba(255,255,255,0.85); line-height: 1.75; max-width: 600px; }
+        .hero-img-wrap {
+            position: relative;
+            border-radius: 20px; overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+            animation: floatY 5s ease-in-out infinite;
+            background: #fff;
+        }
+        .hero-img-wrap img { width: 100%; display: block; }
+        @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+        .hero-btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+        .btn-hero-primary {
+            background: #fff; color: var(--p1); font-weight: 700;
+            border-radius: 50px; padding: 13px 32px; border: none;
+            transition: all .3s; text-decoration: none; font-size: .93rem;
+        }
+        .btn-hero-primary:hover { background: var(--p2); color: var(--dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(34,211,238,.4); }
+        .btn-hero-outline {
+            border: 2px solid rgba(255,255,255,0.4); color: #fff; font-weight: 600;
+            border-radius: 50px; padding: 13px 28px;
+            transition: all .3s; text-decoration: none; font-size: .93rem;
+            background: rgba(255,255,255,0.08); backdrop-filter: blur(4px);
+        }
+        .btn-hero-outline:hover { border-color: #fff; background: rgba(255,255,255,0.18); color: #fff; }
 
-  <!-- Icon Font Stylesheet -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        /* ---- SECTION HELPERS ---- */
+        .sec { padding: 80px 0; }
+        .sec-alt { background: var(--bg-sky); }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-size: 0.74rem; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--p1); margin-bottom: 10px;
+        }
+        .eyebrow::before { content: ""; width: 22px; height: 3px; background: var(--grad); border-radius: 2px; flex-shrink: 0; }
+        .sec-title { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; color: var(--dark); line-height: 1.25; }
+        .sec-desc { color: #64748b; font-size: .97rem; line-height: 1.75; max-width: 680px; }
 
-  <!-- Libraries Stylesheet -->
-  <link href="lib/animate/animate.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        /* Problem/Solution boxes */
+        .audience-box {
+            padding: 22px 24px; border-radius: 14px;
+            background: #EEF0FF; border-left: 4px solid var(--p1);
+            margin-bottom: 16px;
+        }
+        .problem-box {
+            padding: 22px 24px; border-radius: 14px;
+            background: #FFF7ED; border-left: 4px solid #EA580C;
+            margin-bottom: 16px;
+        }
+        .solution-box {
+            padding: 22px 24px; border-radius: 14px;
+            background: #ECFEFF; border-left: 4px solid var(--p2);
+        }
+        .audience-box h6 { color: var(--p1); font-weight: 700; margin-bottom: 8px; }
+        .problem-box h6 { color: #C2410C; font-weight: 700; margin-bottom: 8px; }
+        .solution-box h6 { color: #0E7490; font-weight: 700; margin-bottom: 8px; }
+        .audience-box p, .problem-box p, .solution-box p { font-size: .91rem; margin: 0; line-height: 1.65; }
 
-  <!-- Customized Bootstrap Stylesheet -->
-  <link href="css/bootstrap.min.css" rel="stylesheet">
+        /* ---- KPI CARDS ---- */
+        .kpi-card {
+            background: #fff; border-radius: 14px; padding: 22px;
+            border: 1px solid rgba(76,59,207,.14);
+            display: flex; align-items: flex-start; gap: 14px;
+            height: 100%; transition: .3s;
+        }
+        .kpi-card:hover { border-color: var(--p2); box-shadow: 0 10px 26px rgba(34,211,238,.16); transform: translateY(-4px); }
+        .kpi-icon {
+            width: 44px; height: 44px; border-radius: 12px;
+            background: var(--grad); color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.15rem; flex-shrink: 0;
+        }
+        .kpi-card h6 { font-weight: 700; color: var(--dark); margin-bottom: 4px; font-size: .95rem; }
+        .kpi-card p { font-size: .85rem; color: #64748b; margin: 0; line-height: 1.55; }
 
-  <!-- Template Stylesheet -->
-  <link href="css/style.css" rel="stylesheet">
+        /* ---- TLD CARDS ---- */
+        .tld-card {
+            background: #fff; border-radius: 16px; padding: 28px 26px;
+            height: 100%; border: 1px solid rgba(76,59,207,0.14);
+            transition: all .35s cubic-bezier(.165,.84,.44,1);
+            position: relative; overflow: hidden;
+        }
+        .tld-card::before {
+            content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--grad); transform: scaleX(0); transition: .35s; transform-origin: left;
+        }
+        .tld-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(76,59,207,.16); border-color: rgba(76,59,207,.3); }
+        .tld-card:hover::before { transform: scaleX(1); }
+        .tld-tag {
+            display: inline-block; font-size: 1.5rem; font-weight: 800; line-height: 1.1;
+            background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text; margin-bottom: 10px;
+        }
+        .tld-card p { font-size: .88rem; color: #64748b; margin: 0; line-height: 1.65; }
+
+        /* ---- NUMBERED FLOW CARDS ---- */
+        .num-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+            gap: 16px;
+        }
+        .num-card {
+            background: #fff; border-radius: 16px; padding: 26px 24px;
+            border: 1px solid rgba(76,59,207,.14); height: 100%;
+            transition: .3s; position: relative; overflow: hidden;
+        }
+        .num-card::after {
+            content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 4px;
+            background: var(--grad); transform: scaleX(0); transform-origin: left; transition: .35s;
+        }
+        .num-card:hover { transform: translateY(-6px); box-shadow: 0 16px 36px rgba(76,59,207,.16); }
+        .num-card:hover::after { transform: scaleX(1); }
+        .num-badge {
+            width: 46px; height: 46px; border-radius: 50%;
+            background: var(--grad); color: #fff; font-size: .98rem; font-weight: 800;
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 16px; box-shadow: 0 6px 16px rgba(76,59,207,.32);
+        }
+        .num-card h5 { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .num-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.65; }
+        .num-card p a { color: var(--p1); font-weight: 700; text-decoration: none; }
+        .num-card p a:hover { text-decoration: underline; }
+
+        /* ---- FEATURE CARDS ---- */
+        .feat-card {
+            background: #fff; border-radius: 16px; padding: 28px 24px;
+            height: 100%; border: 1px solid rgba(76,59,207,0.14);
+            transition: all .35s cubic-bezier(.165,.84,.44,1);
+            position: relative; overflow: hidden;
+        }
+        .feat-card::before {
+            content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--grad); transform: scaleX(0); transition: .35s; transform-origin: left;
+        }
+        .feat-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(76,59,207,.14); border-color: rgba(76,59,207,.3); }
+        .feat-card:hover::before { transform: scaleX(1); }
+        .feat-icon {
+            width: 52px; height: 52px; background: var(--grad);
+            border-radius: 14px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem; color: #fff; margin-bottom: 16px;
+            box-shadow: 0 6px 18px rgba(76,59,207,.28);
+        }
+        .feat-card h5 { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .feat-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+
+        /* ---- PANEL + CHECKLIST ---- */
+        .panel-card {
+            background: #fff; border-radius: 20px; padding: 38px;
+            border: 1px solid rgba(76,59,207,.16); height: 100%;
+            transition: .3s;
+        }
+        .panel-card:hover { box-shadow: 0 18px 44px rgba(76,59,207,.12); transform: translateY(-4px); }
+        .panel-card h4 { font-weight: 800; color: var(--dark); font-size: 1.15rem; margin-bottom: 10px; }
+        .panel-card > p { color: #64748b; font-size: .91rem; line-height: 1.65; }
+        .pick-list { list-style: none; padding: 0; margin: 4px 0 0; }
+        .pick-list li {
+            display: flex; gap: 12px; align-items: flex-start;
+            font-size: .9rem; color: #475569; line-height: 1.65;
+            padding: 13px 0; border-bottom: 1px dashed rgba(76,59,207,.16);
+        }
+        .pick-list li:last-child { border-bottom: none; padding-bottom: 0; }
+        .pick-list li i { color: var(--p2); font-size: 1.05rem; margin-top: 2px; flex-shrink: 0; }
+        .pick-list li strong { color: var(--dark); }
+        .info-note {
+            background: #fff; border-radius: 16px; padding: 22px 26px;
+            border: 1px solid rgba(76,59,207,.16); margin-top: 24px;
+            font-size: .9rem; color: #475569; line-height: 1.7;
+        }
+        .info-note strong { color: var(--dark); }
+
+        /* ---- COMPARISON TABLE ---- */
+        .cmp-wrap { overflow-x: auto; border-radius: 16px; border: 1px solid rgba(76,59,207,.16); background: #fff; }
+        .cmp-table { width: 100%; min-width: 640px; border-collapse: collapse; margin: 0; }
+        .cmp-table thead th {
+            background: var(--grad); color: #fff; font-weight: 700; font-size: .9rem;
+            padding: 17px 22px; text-align: left; border: none;
+        }
+        .cmp-table tbody td {
+            padding: 16px 22px; font-size: .89rem; color: #475569;
+            border-top: 1px solid rgba(0,0,0,.06); vertical-align: top; line-height: 1.6;
+        }
+        .cmp-table tbody tr:nth-child(even) td { background: #F8F7FE; }
+        .cmp-table tbody td:first-child { font-weight: 700; color: var(--dark); white-space: nowrap; }
+
+        /* ---- COST FACTORS ---- */
+        .cost-card {
+            background: #fff; border-radius: 14px; padding: 24px;
+            height: 100%; border: 1px solid rgba(76,59,207,.14);
+            transition: .3s;
+        }
+        .cost-card:hover { border-color: var(--p1); box-shadow: 0 10px 28px rgba(76,59,207,.14); transform: translateY(-4px); }
+        .cost-num {
+            font-size: 2rem; font-weight: 800;
+            background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text; line-height: 1; margin-bottom: 8px;
+        }
+        .cost-card h5 { font-weight: 700; color: var(--dark); font-size: .97rem; margin-bottom: 8px; }
+        .cost-card p { font-size: .86rem; color: #64748b; margin: 0; line-height: 1.6; }
+        .note-bar {
+            background: #fff; border-left: 4px solid var(--p2); border-radius: 0 14px 14px 0;
+            padding: 20px 24px; font-size: .89rem; color: #475569; line-height: 1.7;
+        }
+
+        /* ---- FAQ ---- */
+        .faq-item {
+            background: #fff; border-radius: 14px; margin-bottom: 12px;
+            border: 1px solid rgba(76,59,207,.14); overflow: hidden;
+            transition: .3s;
+        }
+        .faq-item:hover { border-color: rgba(76,59,207,.32); }
+        .faq-q {
+            padding: 20px 24px; font-weight: 700; color: var(--dark);
+            cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+            font-size: .97rem; transition: .2s;
+        }
+        .faq-q .fi { transition: transform .3s; color: var(--p1); font-size: 1.1rem; flex-shrink: 0; margin-left: 12px; }
+        .faq-a {
+            padding: 0 24px; max-height: 0; overflow: hidden;
+            transition: all .4s; color: #475569; font-size: .93rem; line-height: 1.75;
+        }
+        .faq-item.open .faq-q { color: var(--p1); }
+        .faq-item.open .faq-q .fi { transform: rotate(45deg); }
+        .faq-item.open .faq-a { max-height: 480px; padding: 0 24px 20px; }
+
+        /* ---- RELATED SERVICES ---- */
+        .rel-card {
+            border-radius: 14px; overflow: hidden;
+            border: 1px solid rgba(0,0,0,.08); transition: .3s; height: 100%; background: #fff;
+        }
+        .rel-card:hover { transform: translateY(-6px); box-shadow: 0 16px 36px rgba(0,0,0,.1); }
+        .rel-top { height: 5px; background: var(--grad); }
+        .rel-body { padding: 24px; }
+        .rel-body .ri { font-size: 2rem; color: var(--p1); margin-bottom: 12px; display: block; }
+        .rel-body h6 { font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .rel-body p { font-size: .83rem; color: #64748b; margin-bottom: 12px; line-height: 1.55; }
+        .rel-body a { font-size: .87rem; font-weight: 600; color: var(--p1); text-decoration: none; }
+        .rel-body a:hover { text-decoration: underline; }
+
+        /* ---- CTA ---- */
+        .cta-sec {
+            background: var(--dark); padding: 80px 0; position: relative; overflow: hidden;
+        }
+        .cta-sec::before {
+            content: ""; position: absolute; inset: 0;
+            background: radial-gradient(circle at 15% 60%, rgba(76,59,207,.6) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 40%, rgba(34,211,238,.35) 0%, transparent 55%);
+        }
+        .cta-sec h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); font-weight: 800; color: #fff; }
+        .cta-sec p.sub { color: rgba(255,255,255,.78); font-size: 1rem; max-width: 620px; margin: 0 auto 36px; }
+        .btn-cta-w {
+            background: #fff; color: var(--p1); font-weight: 700;
+            border-radius: 50px; padding: 14px 36px; text-decoration: none; font-size: .95rem;
+            transition: .3s; border: 2px solid #fff; display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-cta-w:hover { background: transparent; color: #fff; }
+        .btn-cta-o {
+            border: 2px solid rgba(255,255,255,.4); color: #fff; font-weight: 600;
+            border-radius: 50px; padding: 14px 28px; text-decoration: none; font-size: .95rem;
+            transition: .3s; display: inline-flex; align-items: center; gap: 8px;
+        }
+        .btn-cta-o:hover { border-color: #fff; background: rgba(255,255,255,.12); color: #fff; }
+    </style>
 </head>
-
 <body>
-  <!-- Spinner Start -->
-  <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
-  </div>
-  <!-- Spinner End -->
 
-  <!-- Topbar Start -->
-  <div class="container-fluid bg-dark-blue text-white d-none d-lg-flex">
-    <div class="container py-2">
-      <div class="d-flex align-items-center">
-        <a href="index.html">
-          <h2 class="text-white fw-bold m-0">SINGULAR WEB-TECH</h2>
-        </a>
-        <div class="ms-auto d-flex align-items-center">
-          <small class="ms-4"><i class="fa fa-envelope me-3"></i><a href="mailto:enquiry@singularwebtech.com" class="text-white">enquiry@singularwebtech.com</a></small>
-          <small class="ms-4"><i class="fa fa-phone-alt me-3"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></small>
-          <div class="ms-3 d-flex">
-            <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
-            <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
-            <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
-          </div>
-        </div>
-      </div>
+    <!-- Spinner -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width:3rem;height:3rem;"></div>
     </div>
-  </div>
-  <!-- Topbar End -->
 
-  <!-- Navbar Start -->
-  <div class="container-fluid bg-white sticky-top">
-    <div class="container">
-      <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
-        <a href="index.html" class="navbar-brand d-lg-none">
-          <img src="img/Logo_singular-final.png" class="img-fluid" style="width: 40px;" alt="Logo"> SINGULAR WEB-TECH
-        </a>
-        <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <div class="navbar-nav">
-            <a href="index.html" class="nav-item d-none d-md-block">
-              <img src="img/Logo_singular-final.png" class="navbar-brand" style="width: 50px;" alt="Logo">
-            </a>
-            <a href="index.html" class="nav-item nav-link">Home</a>
-            <a href="about.html" class="nav-item nav-link">About</a>
-            <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Services</a>
-                            <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0 shadow">
+    <!-- Topbar -->
+    <div class="container-fluid bg-dark-blue text-white d-none d-lg-flex">
+        <div class="container py-2">
+            <div class="d-flex align-items-center">
+                <a href="index.html"><h2 class="text-white fw-bold m-0">SINGULAR WEB-TECH</h2></a>
+                <div class="ms-auto d-flex align-items-center">
+                    <small class="ms-4"><i class="fa fa-envelope me-2"></i><a href="mailto:enquiry@singularwebtech.com" class="text-white">enquiry@singularwebtech.com</a></small>
+                    <small class="ms-4"><i class="fa fa-phone-alt me-2"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></small>
+                    <div class="ms-3 d-flex">
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-sm-square btn-light text-primary rounded-circle ms-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container-fluid bg-white sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-white navbar-light p-lg-0">
+                <a href="index.html" class="navbar-brand d-lg-none"><img src="img/Logo_singular-final.png" class="img-fluid" style="width:40px;" alt="Logo"> SINGULAR WEB-TECH</a>
+                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav">
+                        <a href="index.html" class="nav-item d-none d-md-block">
+                            <img src="img/Logo_singular-final.png" class="navbar-brand" style="width: 50px;" alt="Logo">
+                        </a>
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Services</a>
+                            <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0">
                                 <a href="web-designing.html" class="dropdown-item">Web Designing</a>
                                 <a href="web-development.html" class="dropdown-item">Web Development</a>
-                                <a href="domain-registration.html" class="dropdown-item">Domain Registration</a>
+                                <a href="domain-registration.html" class="dropdown-item active">Domain Registration</a>
                                 <a href="web-hosting.html" class="dropdown-item">Web Hosting</a>
                                 <a href="email-hosting.html" class="dropdown-item">Email Hosting</a>
                                 <a href="payment-gateway.html" class="dropdown-item">Payment Gateway</a>
@@ -95,605 +375,529 @@
                                 <a href="seo.html" class="dropdown-item">SEO</a>
                             </div>
                         </div>
-            <a href="work.html" class="nav-item nav-link">Work</a>
-            <a href="reviews.html" class="nav-item nav-link">Reviews</a>
-            <a href="suport.html" class="nav-item nav-link">Support</a>
-            <a href="blogs.html" class="nav-item nav-link active">Blogs</a>Blogs</a>
-            <a href="contact.html" class="nav-item nav-link">Contact</a>
-          </div>
-          <div class="ms-auto">
-            <a href="" class="btn btn-primary rounded-pill py-2 px-3" data-bs-toggle="modal" data-bs-target="#getQuote">Get A Quote</a>
-          </div>
-        </div>
-      </nav>
-    </div>
-  </div>
-  <!-- Navbar End -->
-
-  <!-- Get A Quote Modal -->
-  <div class="modal modal-video fade" id="getQuote" tabindex="-1" aria-labelledby="getQuoteLabel" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content rounded-0">
-        <div class="modal-header">
-          <h3 class="modal-title" id="getQuoteLabel">Get A Free Quote</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body p-4">
-          <form>
-            <div class="row g-3">
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="text" class="form-control" id="name" placeholder="Your Name" required>
-                  <label for="name">Your Name</label>
+                        <a href="work.html" class="nav-item nav-link">Work</a>
+                        <a href="reviews.html" class="nav-item nav-link">Reviews</a>
+                        <a href="suport.html" class="nav-item nav-link">Support</a>
+                        <a href="blogs.html" class="nav-item nav-link">Blogs</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <div class="ms-auto">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-2 px-4">Get A Quote</a>
+                    </div>
                 </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="email" class="form-control" id="mail" placeholder="Your Email" required>
-                  <label for="mail">Your Email</label>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="getQuote" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold">Get A Quote</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="text" class="form-control" id="mobile" placeholder="Your Mobile" required>
-                  <label for="mobile">Your Mobile</label>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-sm-6"><div class="form-floating"><input type="text" class="form-control" id="qn" placeholder="Name"><label for="qn">Your Name</label></div></div>
+                            <div class="col-sm-6"><div class="form-floating"><input type="tel" class="form-control" id="qp" placeholder="Mobile"><label for="qp">Mobile Number</label></div></div>
+                            <div class="col-12"><div class="form-floating"><input type="email" class="form-control" id="qe" placeholder="Email"><label for="qe">Email Address</label></div></div>
+                            <div class="col-12"><div class="form-floating">
+                                <select class="form-select" id="qs">
+                                    <option>Website Development Services</option>
+                                    <option>Google Business Profile Optimization</option>
+                                    <option>Google Ads Management Services</option>
+                                    <option>Meta Ads Management</option>
+                                    <option>SEO Services</option>
+                                    <option selected>Domain Registration</option>
+                                    <option>Web Hosting</option>
+                                    <option>Payment Gateway Integration Services</option>
+                                </select>
+                                <label for="qs">Service Required</label>
+                            </div></div>
+                            <div class="col-12"><div class="form-floating"><textarea class="form-control" id="qm" placeholder="Brief Project Details" style="height:85px"></textarea><label for="qm">Brief Project Details</label></div></div>
+                            <div class="col-12"><button class="btn btn-primary w-100 py-3 fw-bold rounded-pill" type="submit">Send My Request</button></div>
+                        </div>
+                    </form>
                 </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <select class="form-select" id="service">
-                    <option value="Website Development Services">Website Development Services</option>
-                    <option value="Google Business Profile Optimization">Google Business Profile Optimization</option>
-                    <option value="Google Ads Management Services">Google Ads Management Services</option>
-                    <option value="Meta Ads Management">Meta Ads Management</option>
-                    <option value="SEO Services">SEO Services</option>
-                    <option value="Payment Gateway Integration Services">Payment Gateway Integration Services</option>
-                    <option value="Web Hosting Services">Web Hosting Services</option>
-                    <option value="Domain Registration Services" selected>Domain Registration Services</option>
-                  </select>
-                  <label for="service">Selected Service</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="pg-hero">
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="hero-pill">Claim Your Digital Real Estate</span>
+                    <nav aria-label="breadcrumb" class="mb-3">
+                        <ol class="breadcrumb mb-0" style="--bs-breadcrumb-divider-color:rgba(255,255,255,0.4)">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#" class="text-white-50">Services</a></li>
+                            <li class="breadcrumb-item text-white active">Domain Registration</li>
+                        </ol>
+                    </nav>
+                    <h1>Domain Registration for Your Business Website</h1>
+                    <p class="lead-text">At Singular Web Tech, we provide fast, secure, and hassle-free domain registration services to help you claim your brand&rsquo;s online identity. Whether you need a global .com, a localized .in, or an industry-specific extension, we handle the entire registration, DNS configuration, and renewal process so you can focus on building your business without technical headaches.</p>
+                    <div class="hero-btn-row">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn-hero-primary"><i class="bi bi-search me-2"></i>Check Domain Availability</a>
+                        <a href="tel:8108062510" class="btn-hero-outline"><i class="fa fa-phone-alt me-2"></i>+91 81080 62510</a>
+                    </div>
                 </div>
-              </div>
-              <div class="col-12">
-                <div class="form-floating">
-                  <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 120px"></textarea>
-                  <label for="message">Project Requirements</label>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
+                    <div class="hero-img-wrap">
+                        <img src="img/blog/domainregistration.png" alt="Domain Registration Services - Singular Web Tech">
+                    </div>
                 </div>
-              </div>
-              <div class="col-12 text-center">
-                <button class="btn btn-primary w-100 py-3" type="submit">Submit Request</button>
-              </div>
             </div>
-          </form>
         </div>
-      </div>
-    </div>
-  </div>
-  <!-- Modal End -->
+    </section>
 
-  <!-- Page Header Start -->
-  <div class="container-fluid page-header-service py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-    <div class="container text-center py-5">
-      <span class="badge badge-service px-3 py-2 rounded-pill mb-3">Identity Tech 08</span>
-      <h1 class="display-4 text-white mb-3 animated slideInDown">Domain Registration for Your Business Website</h1>
-      <p class="lead text-white-50 mx-auto mb-4" style="max-width: 800px;">At Singular Web Tech, we provide fast, secure, and hassle-free domain registration services to lock down your brand’s digital identity. Global .com, localized .in, and industry extensions with full DNS support.</p>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb justify-content-center mb-0">
-          <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Home</a></li>
-          <li class="breadcrumb-item"><a href="blogs.html" class="text-white-50">Blogs</a></li>
-          <li class="breadcrumb-item text-white active" aria-current="page">Domain Registration Services</li>
-        </ol>
-      </nav>
-      <div class="mt-4">
-        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-3 px-5 me-2">Get Free Consultation</a>
-        <a href="tel:8108062510" class="btn btn-outline-light rounded-pill py-3 px-4"><i class="fa fa-phone-alt me-2"></i>+91 8108062510</a>
-      </div>
-    </div>
-  </div>
-  <!-- Page Header End -->
+    <!-- ==================== H2: REGISTER A DOMAIN THAT BUILDS YOUR ONLINE IDENTITY ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="eyebrow">Who This Is For</span>
+                    <h2 class="sec-title">Register a Domain That Builds Your Online Identity</h2>
 
-  <!-- Overview Section: Audience, Problem & Solution -->
-  <section class="container-xxl py-5">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Strategic Overview</p>
-        <h2 class="display-6 mb-3">Tailored Digital Solutions for Measurable Growth</h2>
-        <p class="text-muted">We don't do cookie-cutter execution. Every strategy is built around your specific business model and customer journey.</p>
-      </div>
-
-      <div class="row g-4">
-        <!-- Who This Is For -->
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="service-lead-card card-audience">
-            <div class="d-flex align-items-center mb-3">
-              <div class="btn-square bg-light rounded-circle text-primary me-3 flex-shrink-0" style="width: 50px; height: 50px;">
-                <i class="fas fa-users fs-5"></i>
-              </div>
-              <h5 class="mb-0">Who This Is For</h5>
-            </div>
-            <p class="text-muted mb-0">Startups, newly forming businesses, professionals, and established companies launching new product lines in India and globally.</p>
-          </div>
-        </div>
-
-        <!-- The Problem -->
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="service-lead-card card-problem">
-            <div class="d-flex align-items-center mb-3">
-              <div class="btn-square bg-light rounded-circle text-danger me-3 flex-shrink-0" style="width: 50px; height: 50px;">
-                <i class="fas fa-exclamation-triangle fs-5"></i>
-              </div>
-              <h5 class="mb-0">The Common Pitfalls</h5>
-            </div>
-            <p class="text-muted mb-0">Choosing the wrong domain name, misconfiguring DNS records, or accidentally missing an annual renewal can result in losing your brand identity to domain squatters.</p>
-          </div>
-        </div>
-
-        <!-- Our Solution -->
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="service-lead-card card-solution">
-            <div class="d-flex align-items-center mb-3">
-              <div class="btn-square bg-light rounded-circle text-success me-3 flex-shrink-0" style="width: 50px; height: 50px;">
-                <i class="fas fa-check-circle fs-5"></i>
-              </div>
-              <h5 class="mb-0">Our Proactive Solution</h5>
-            </div>
-            <p class="text-muted mb-0">We act as your dedicated domain management partner, ensuring 100% legal ownership in your name, automated renewal protections, and seamless connection to your hosting and business email.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Deliverables / What We Include Section -->
-  <section class="container-xxl py-5 bg-light">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Core Deliverables</p>
-        <h2 class="display-6 mb-3">What We Provide with Domain Registration</h2>
-        <p class="text-muted">Complete, secure domain setup with zero hidden renewal traps.</p>
-      </div>
-
-      <div class="row g-4">
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
-            <h5 class="mb-3">Global & Regional TLDs</h5>
-            <p class="text-muted mb-0">Instant registration of .com, .in, .co.in, .org, .net, and tech extensions like .io and .ai.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
-            <h5 class="mb-3">100% Legal Registrant Ownership</h5>
-            <p class="text-muted mb-0">You are the sole legal owner of your domain. We never hold your domain name hostage.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-database"></i></div>
-            <h5 class="mb-3">Free WHOIS Privacy Masking</h5>
-            <p class="text-muted mb-0">Shield your personal mobile number and physical address from public registrar scraper databases.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-envelope-open-text"></i></div>
-            <h5 class="mb-3">Complete DNS Configuration</h5>
-            <p class="text-muted mb-0">Expert setup of A, CNAME, MX, and TXT records for your website and email hosting.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
-            <h5 class="mb-3">Automated Renewal Guard</h5>
-            <p class="text-muted mb-0">Configuring auto-renewal protections so your domain never accidentally drops into expensive redemption periods.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-search"></i></div>
-            <h5 class="mb-3">Seamless Domain Transfers</h5>
-            <p class="text-muted mb-0">Effortlessly transfer existing domains to our management, or request your EPP code anytime with zero hurdles.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-plug"></i></div>
-            <h5 class="mb-3">Subdomain Management</h5>
-            <p class="text-muted mb-0">Setting up unlimited subdomains (e.g. app.yourbrand.com, portal.yourbrand.com) for staging and apps.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
-            <h5 class="mb-3">DNSSEC Security</h5>
-            <p class="text-muted mb-0">Domain Name System Security Extensions to protect your visitors against DNS spoofing attacks.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="feature-box">
-            <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
-            <h5 class="mb-3">Consolidated IT Billing</h5>
-            <p class="text-muted mb-0">Manage your website, domain, and server hosting through a single transparent vendor relationship.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Process Methodology Section -->
-  <section class="container-xxl py-5">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Proven Execution</p>
-        <h2 class="display-6 mb-3">Our 4-Step Registration Process</h2>
-        <p class="text-muted">A clear, transparent roadmap from initial kickoff to launch and continuous optimization.</p>
-      </div>
-
-      <div class="row g-4">
-        <div class="col-lg-3 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="process-step-card">
-            <span class="process-step-number">01</span>
-            <h5 class="mb-2">Availability Search</h5>
-            <p class="text-muted small mb-0">Conducting real-time global registry checks for your desired business names.</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="process-step-card">
-            <span class="process-step-number">02</span>
-            <h5 class="mb-2">Legal Registration</h5>
-            <p class="text-muted small mb-0">Registering the domain directly under your official business and contact details.</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="process-step-card">
-            <span class="process-step-number">03</span>
-            <h5 class="mb-2">DNS & MX Setup</h5>
-            <p class="text-muted small mb-0">Pointing nameservers and configuring mail exchange records for business email.</p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 mb-4 wow fadeInUp" data-wow-delay="0.4s">
-          <div class="process-step-card">
-            <span class="process-step-number">04</span>
-            <h5 class="mb-2">Global Activation</h5>
-            <p class="text-muted small mb-0">Rapid global DNS propagation ensuring your domain resolves in minutes worldwide.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Custom Contextual Sections (Tables, Insights, Types) -->
-
-  <!-- Domain Registration vs Domain Hosting Comparison -->
-  <section class="container-xxl py-5">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Foundational Concept</p>
-        <h2 class="display-6 mb-3">Domain Registration vs. Web Hosting: The Core Differences</h2>
-        <p class="text-muted">These two services are often confused, but you need both to launch a functioning business website.</p>
-      </div>
-
-      <div class="comparison-table-wrapper table-responsive wow fadeInUp" data-wow-delay="0.2s">
-        <table class="table comparison-table mb-0">
-          <thead>
-            <tr>
-              <th>Feature</th>
-              <th>Domain Registration</th>
-              <th>Web Hosting</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>What it is</strong></td>
-              <td>Your website's unique address on the web (e.g. singularwebtech.com)</td>
-              <td>The digital server space where your website's actual files and databases live</td>
-            </tr>
-            <tr>
-              <td><strong>Real-World Analogy</strong></td>
-              <td>The street address of your office building</td>
-              <td>The physical building and office space built at that address</td>
-            </tr>
-            <tr>
-              <td><strong>Renewal Cycle</strong></td>
-              <td>Typically leased on an annual basis (1 to 10 years)</td>
-              <td>Billed monthly or annually depending on server requirements</td>
-            </tr>
-            <tr>
-              <td><strong>Provider</strong></td>
-              <td>ICANN-accredited domain registrars (managed via Singular Web Tech)</td>
-              <td>Hosting infrastructure companies (managed via Singular Web Tech)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="text-center mt-4">
-        <p class="text-muted small fst-italic">Note: We manage both your domain and web hosting under one single roof, simplifying billing and technical support.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Best Practices for Choosing a Domain -->
-  <section class="container-xxl py-5 bg-light">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Brand Guidance</p>
-        <h2 class="display-6 mb-3">5 Rules for Choosing a High-Value Business Domain</h2>
-        <p class="text-muted">Your domain is your brand's permanent digital handshake. Follow these proven naming principles:</p>
-      </div>
-
-      <div class="row g-4">
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-compress-alt"></i></div>
-            <h5 class="mb-3">1. Short & Memorable</h5>
-            <p class="text-muted small mb-0">Aim for 15 characters or fewer. Keep it effortless to spell, say, and share on phone calls without confusion.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-tag"></i></div>
-            <h5 class="mb-3">2. Brandability Over Keyword Stuffing</h5>
-            <p class="text-muted small mb-0">A unique, memorable name builds long-term brand equity far better than a clunky string of generic keywords.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-ban"></i></div>
-            <h5 class="mb-3">3. Avoid Hyphens & Numbers</h5>
-            <p class="text-muted small mb-0">Hyphens and numbers trigger spam filters, confuse voice search devices, and are frequently misheard by buyers.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-trademark"></i></div>
-            <h5 class="mb-3">4. Check Trademarks First</h5>
-            <p class="text-muted small mb-0">Ensure your chosen name doesn't infringe on existing registered trademarks in your industry to prevent costly legal battles.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
-            <h5 class="mb-3">5. Secure Both .COM & .IN</h5>
-            <p class="text-muted small mb-0">Protect your intellectual property by securing both the global (.com) and Indian (.in) extensions before competitors do.</p>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="feature-box h-100">
-            <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
-            <h5 class="mb-3">6. Free WHOIS Privacy</h5>
-            <p class="text-muted small mb-0">We mask your personal phone number, home address, and email from public spam directories at zero extra charge.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Transparent Pricing & Consultation Banner -->
-  <section class="container-xxl py-5">
-    <div class="container">
-      <div class="row g-5 align-items-center">
-        <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-          <p class="fs-5 fw-medium text-primary">Transparent Pricing</p>
-          <h2 class="display-6 mb-4">Domain Pricing Factors</h2>
-          <p class="text-muted mb-4">We believe in transparent, value-driven pricing without arbitrary markups or hidden fees. Key factors that determine your investment:</p>
-          <ul class="list-unstyled">
-              <li class="d-flex align-items-start mb-3">
-                <i class="bi bi-check-circle-fill text-primary fs-5 me-3 flex-shrink-0 mt-1"></i>
-                <div>
-                  <strong class="text-dark">TLD Extension Type:</strong> <span class="text-muted">Standard .com and .in domains are highly economical, whereas specialty extensions (.io, .ai) have higher registry fees.</span>
+                    <div class="audience-box mt-4">
+                        <h6><i class="bi bi-people-fill me-2"></i>Who This Is For</h6>
+                        <p>Startups, new businesses, established companies launching new products, and professionals in India and globally looking to secure their digital real estate.</p>
+                    </div>
+                    <div class="problem-box">
+                        <h6><i class="bi bi-exclamation-triangle-fill me-2"></i>The Problem</h6>
+                        <p>Choosing the wrong domain name, missing a renewal deadline, or struggling with complex DNS settings can lead to lost brand equity, website downtime, or worse&mdash;losing your domain name to a cybersquatter.</p>
+                    </div>
+                    <div class="solution-box">
+                        <h6><i class="bi bi-check-circle-fill me-2"></i>Our Solution</h6>
+                        <p>We act as your trusted domain management partner. We don&rsquo;t just sell you a name; we ensure it is registered correctly, protected with privacy features, and seamlessly connected to your <a href="web-hosting-services-for-businesses.html" style="color:var(--p1);font-weight:700;text-decoration:none">web hosting</a> and professional email services from day one.</p>
+                    </div>
                 </div>
-              </li>
-              <li class="d-flex align-items-start mb-3">
-                <i class="bi bi-check-circle-fill text-primary fs-5 me-3 flex-shrink-0 mt-1"></i>
-                <div>
-                  <strong class="text-dark">Premium Domain Status:</strong> <span class="text-muted">Pre-owned or short dictionary words classified as premium by the registry carry higher one-time acquisition fees.</span>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.15s">
+                    <div class="p-4 p-lg-5 rounded-4" style="background:var(--bg-sky);border:1px solid rgba(76,59,207,.16);">
+                        <span class="eyebrow">Brand Protection</span>
+                        <h2 class="sec-title mt-1" style="font-size:1.65rem;">Why Your Domain Name Matters</h2>
+                        <p class="text-muted mt-2 mb-4" style="font-size:.94rem;">The right domain does more than point to a website &mdash; it is the asset every other marketing channel depends on:</p>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-award-fill"></i></div>
+                                <div>
+                                    <h6>First Impression &amp; Credibility</h6>
+                                    <p>A clean, memorable domain is the first thing a customer judges you on &mdash; before they see a single page.</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-search"></i></div>
+                                <div>
+                                    <h6>Findability</h6>
+                                    <p>A name people can spell and say out loud is a name they can search for and type without errors.</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-shield-lock-fill"></i></div>
+                                <div>
+                                    <h6>Ownership You Control</h6>
+                                    <p>Registered in your name, protected with WHOIS privacy, and never held hostage by a provider.</p>
+                                </div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-icon"><i class="bi bi-diagram-2-fill"></i></div>
+                                <div>
+                                    <h6>One Connected Ecosystem</h6>
+                                    <p>Domain, hosting, and business email wired together from day one instead of stitched together later.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-              </li>
-              <li class="d-flex align-items-start mb-3">
-                <i class="bi bi-check-circle-fill text-primary fs-5 me-3 flex-shrink-0 mt-1"></i>
-                <div>
-                  <strong class="text-dark">Registration Duration:</strong> <span class="text-muted">Securing multi-year registrations upfront locks in current rates and shields against future price increases.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== H2: DOMAIN EXTENSIONS ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Top-Level Domains</span>
+                <h2 class="sec-title mt-1">Domain Extensions We Can Help You Register</h2>
+                <p class="sec-desc mx-auto mt-3">We offer a wide range of Top-Level Domains (TLDs) to match your business goals and target audience:</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="tld-card">
+                        <h5 class="tld-tag">.com</h5>
+                        <p>The global standard for commercial businesses. Best for brand recognition and international reach.</p>
+                    </div>
                 </div>
-              </li>
-          </ul>
-          <p class="text-muted small mt-3 fst-italic">Contact Singular Web Tech to check availability and register your brand's domain today.</p>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="tld-card">
+                        <h5 class="tld-tag">.in</h5>
+                        <p>The official country-code TLD for India. Highly recommended for businesses primarily targeting Indian customers.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="tld-card">
+                        <h5 class="tld-tag">.co.in</h5>
+                        <p>Ideal for registered companies and corporate entities operating within India.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="tld-card">
+                        <h5 class="tld-tag">.org / .net</h5>
+                        <p>Trusted extensions for non-profits, networks, and established organizations.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="tld-card">
+                        <h5 class="tld-tag">Modern / Industry Extensions</h5>
+                        <p>.io (tech/startups), .ai (artificial intelligence), .store (ecommerce), and more.</p>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="cta-banner-service text-center text-lg-start">
-            <span class="badge bg-white text-primary px-3 py-2 rounded-pill mb-3 fw-bold">Free Discovery Session</span>
-            <h3 class="text-white display-6 mb-3">Ready to Scale Your Digital Presence?</h3>
-            <p class="text-white-50 mb-4">Connect directly with our senior engineers and marketing strategists in Mumbai. Get a customized, itemized proposal tailored to your goals.</p>
-            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
-              <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-3 px-4">Request Custom Quote</a>
-              <a href="tel:8108062510" class="btn btn-outline-light rounded-pill py-3 px-4"><i class="fa fa-phone-alt me-2"></i>Call +91 8108062510</a>
+    <!-- ==================== H2: HOW DOMAIN REGISTRATION WORKS ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Step by Step</span>
+                <h2 class="sec-title mt-1">How Domain Registration Works</h2>
+                <p class="sec-desc mx-auto mt-3">Securing your domain is a straightforward, four-step process:</p>
             </div>
-          </div>
+            <div class="num-grid wow fadeInUp" data-wow-delay="0.15s">
+                <div class="num-card">
+                    <div class="num-badge">01</div>
+                    <h5>Search &amp; Availability Check</h5>
+                    <p>We search global registries to confirm your desired domain name is available.</p>
+                </div>
+                <div class="num-card">
+                    <div class="num-badge">02</div>
+                    <h5>Registration &amp; Verification</h5>
+                    <p>We register the domain under your name or company name, ensuring you retain 100% legal ownership.</p>
+                </div>
+                <div class="num-card">
+                    <div class="num-badge">03</div>
+                    <h5>DNS Configuration</h5>
+                    <p>We set up the Domain Name System (DNS) records (A, CNAME, MX) to point your domain to your <a href="web-hosting-services-for-businesses.html">Web Hosting Services</a> and email servers.</p>
+                </div>
+                <div class="num-card">
+                    <div class="num-badge">04</div>
+                    <h5>Propagation &amp; Activation</h5>
+                    <p>The domain becomes active globally, typically within a few minutes to 24 hours.</p>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ Accordion Section -->
-  <section class="container-xxl py-5 bg-light">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Got Questions?</p>
-        <h2 class="display-6 mb-3">Frequently Asked Questions</h2>
-        <p class="text-muted">Clear, upfront answers to help you make informed decisions for your business.</p>
-      </div>
+    <!-- ==================== H2: HOW TO CHOOSE A BUSINESS DOMAIN NAME ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="eyebrow">Best Practices</span>
+                    <h2 class="sec-title mt-1">How to Choose a Business Domain Name</h2>
+                    <p class="sec-desc mt-3">Your domain is often the first impression of your brand. Follow these best practices:</p>
+                    <div class="info-note">
+                        <strong>Rule of thumb:</strong> if you cannot say your domain name once, over the phone, without it being written down &mdash; pick a shorter one.
+                    </div>
+                </div>
+                <div class="col-lg-7 wow fadeInRight" data-wow-delay="0.15s">
+                    <div class="panel-card">
+                        <ul class="pick-list">
+                            <li><i class="bi bi-check-circle-fill"></i><div><strong>Keep it Short and Memorable:</strong> Aim for 15 characters or fewer. Easy to spell, easy to say.</div></li>
+                            <li><i class="bi bi-check-circle-fill"></i><div><strong>Prioritize Brandability:</strong> A unique, brandable name is better than a generic, keyword-stuffed phrase.</div></li>
+                            <li><i class="bi bi-check-circle-fill"></i><div><strong>Avoid Hyphens and Numbers:</strong> These are easily misheard and often associated with spam.</div></li>
+                            <li><i class="bi bi-check-circle-fill"></i><div><strong>Check Trademarks:</strong> Ensure the name doesn&rsquo;t infringe on existing registered trademarks in your industry.</div></li>
+                            <li><i class="bi bi-check-circle-fill"></i><div><strong>Secure Multiple Extensions:</strong> If possible, register both the .com and .in versions of your name to protect your brand from competitors.</div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      <div class="row justify-content-center">
-        <div class="col-lg-9">
-          <div class="accordion faq-accordion" id="serviceFaqAccordion">
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.1s">
-            <h2 class="accordion-header" id="faqHeading0">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse0" aria-expanded="true" aria-controls="faqCollapse0">
-                <i class="far fa-question-circle text-primary me-2"></i> How do I register a domain through Singular Web Tech?
-              </button>
-            </h2>
-            <div id="faqCollapse0" class="accordion-collapse collapse show" aria-labelledby="faqHeading0" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Simply send us your desired brand name. We verify real-time availability, collect required registration details, process payment, and configure all DNS records to point to your hosting.
-              </div>
+    <!-- ==================== H2: DOMAIN REGISTRATION VS DOMAIN HOSTING ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Clear The Confusion</span>
+                <h2 class="sec-title mt-1">Domain Registration vs. Domain Hosting</h2>
+                <p class="sec-desc mx-auto mt-3">These two services are often confused, but they serve entirely different purposes. You need both to have a functioning website.</p>
             </div>
-          </div>
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
-            <h2 class="accordion-header" id="faqHeading1">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                <i class="far fa-question-circle text-primary me-2"></i> How much does a domain name cost per year in India?
-              </button>
-            </h2>
-            <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Standard .com and .in domains typically range between ₹800 to ₹1,500 per year. Specialized extensions (.ai, .io) vary based on global registry fees. We always provide upfront quotes before purchase.
-              </div>
+            <div class="cmp-wrap wow fadeInUp" data-wow-delay="0.15s">
+                <table class="cmp-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Domain Registration</th>
+                            <th>Web Hosting</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>What it is</td>
+                            <td>Your website&rsquo;s address (e.g., singularwebtech.com).</td>
+                            <td>The &ldquo;digital land&rdquo; or server where your website&rsquo;s files live.</td>
+                        </tr>
+                        <tr>
+                            <td>Analogy</td>
+                            <td>The street address of your house.</td>
+                            <td>The actual physical house built at that address.</td>
+                        </tr>
+                        <tr>
+                            <td>Renewal Cycle</td>
+                            <td>Typically billed annually.</td>
+                            <td>Billed monthly or annually, depending on the plan.</td>
+                        </tr>
+                        <tr>
+                            <td>Provider</td>
+                            <td>Domain Registrars (e.g., ICANN-accredited providers).</td>
+                            <td>Hosting Companies (e.g., Singular Web Tech).</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-          </div>
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.3s">
-            <h2 class="accordion-header" id="faqHeading2">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                <i class="far fa-question-circle text-primary me-2"></i> .com vs .in: Which extension should I choose?
-              </button>
-            </h2>
-            <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Choose .com if you target an international or global audience. Choose .in or .co.in if your primary customer base is within India. Registering both is the gold standard for brand protection.
-              </div>
+            <div class="note-bar mt-4 wow fadeInUp" data-wow-delay="0.2s">
+                <strong style="color:var(--dark)">Note:</strong> We can register your domain and host your website under one roof, simplifying your billing and technical support. <a href="web-hosting-services-for-businesses.html" style="color:var(--p1);font-weight:700;text-decoration:none">Explore our web hosting services &rarr;</a>
             </div>
-          </div>
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.1s">
-            <h2 class="accordion-header" id="faqHeading3">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                <i class="far fa-question-circle text-primary me-2"></i> How long does a domain registration last?
-              </button>
-            </h2>
-            <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Domains are registered in increments of 1 to 10 years. You must renew before the expiration date to retain ownership. We recommend enabling auto-renewal.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
-            <h2 class="accordion-header" id="faqHeading4">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
-                <i class="far fa-question-circle text-primary me-2"></i> Can I transfer my existing domain to Singular Web Tech?
-              </button>
-            </h2>
-            <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Yes. As long as your domain is older than 60 days and not locked, we can initiate a smooth transfer with zero downtime for your active website.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item wow fadeInUp" data-wow-delay="0.3s">
-            <h2 class="accordion-header" id="faqHeading5">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
-                <i class="far fa-question-circle text-primary me-2"></i> What happens if my domain expires accidentally?
-              </button>
-            </h2>
-            <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#serviceFaqAccordion">
-              <div class="accordion-body">
-                Expired domains enter a standard 30-day grace period where they can still be renewed at normal cost. Afterward, they enter a costly redemption period before being released publicly. Auto-renewal prevents this risk.
-              </div>
-            </div>
-          </div>
-          </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Explore Other Services -->
-  <section class="container-xxl py-5">
-    <div class="container">
-      <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
-        <p class="fs-5 fw-medium text-primary">Complete IT & Marketing Stack</p>
-        <h2 class="display-6 mb-3">Explore Our Complementary Services</h2>
-        <p class="text-muted">Grow faster by connecting your website, advertising, SEO, and hosting under one cohesive team.</p>
-      </div>
+    <!-- ==================== H2: RENEWAL, TRANSFER & OWNERSHIP ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">You Stay In Control</span>
+                <h2 class="sec-title mt-1">Renewal, Transfer &amp; Ownership</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-person-badge-fill"></i></div>
+                        <h5>Ownership</h5>
+                        <p>When you register a domain through us, you are the legal registrant. We do not hold your domain hostage.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-arrow-repeat"></i></div>
+                        <h5>Renewals</h5>
+                        <p>Domains are leased, not bought permanently. We highly recommend enabling auto-renewal to prevent accidental expiration and loss of your brand name.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="feat-card">
+                        <div class="feat-icon"><i class="bi bi-arrow-left-right"></i></div>
+                        <h5>Transfers</h5>
+                        <p>If you already own a domain elsewhere, we can seamlessly transfer it to our management system for consolidated billing and better support. Conversely, if you ever wish to leave, we will provide your authorization (EPP) code immediately, no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      <div class="row g-4">
-        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-          <div class="service-item position-relative h-100">
-            <div class="service-text rounded p-4 text-center">
-              <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width: 64px; height: 64px;">
-                <img class="img-fluid" src="img/icon/webdevelopment.png" alt="Website Development Services" onerror="this.src='img/icon/icon-1.png'">
-              </div>
-              <h5 class="mb-3 fs-6">Website Development Services</h5>
-              <p class="mb-0 text-muted small text-limit-1">Custom, fast and SEO-ready websites engineered to turn visitors into paying customers.</p>
+    <!-- ==================== H2: DOMAIN PRICING ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="row align-items-start g-5">
+                <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.1s">
+                    <span class="eyebrow">Transparent Pricing</span>
+                    <h2 class="sec-title mt-1">Domain Pricing: What Affects the Cost?</h2>
+                    <p class="sec-desc mt-3">We believe in transparent pricing with no hidden renewal spikes. The cost of a domain depends on a few key factors:</p>
+                    <div class="mt-4">
+                        <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-3 px-5 me-2 fw-bold"><i class="bi bi-chat-dots me-2"></i>Contact Singular Web Tech</a>
+                    </div>
+                    <p class="text-muted mt-3" style="font-size:.88rem;">Contact Singular Web Tech for domain registration and hosting at competitive prices.</p>
+                </div>
+                <div class="col-lg-7 wow fadeInRight" data-wow-delay="0.15s">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="cost-card">
+                                <div class="cost-num">01</div>
+                                <h5>The TLD Extension</h5>
+                                <p>Standard .com or .in domains are highly affordable. Specialty extensions (like .io or .ai) have higher baseline registry fees.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="cost-card">
+                                <div class="cost-num">02</div>
+                                <h5>Premium Domains</h5>
+                                <p>If a domain is considered &ldquo;premium&rdquo; by the registry (e.g., a short, highly desirable dictionary word), it will carry a higher one-time or annual price.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="cost-card">
+                                <div class="cost-num">03</div>
+                                <h5>Registration Duration</h5>
+                                <p>Registering for multiple years upfront often secures a slight discount and protects you from future registry price hikes.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="cost-card">
+                                <div class="cost-num">04</div>
+                                <h5>Privacy Protection</h5>
+                                <p>We include WHOIS privacy protection at no extra cost on eligible domains, keeping your personal name, address, and phone number hidden from public databases.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="note-bar mt-3 wow fadeInUp" data-wow-delay="0.25s">
+                        <strong style="color:var(--dark)">Note:</strong> We do not claim that .com intrinsically &ldquo;ranks better&rdquo; in Google than .in. Google treats both equally. The choice should be based on your target audience, brand perception, and availability.
+                    </div>
+                </div>
             </div>
-            <div class="service-btn rounded-0 rounded-bottom">
-              <a class="text-primary fw-medium" href="website-development-services.html">Read More <i class="bi bi-chevron-double-right ms-1"></i></a>
-            </div>
-          </div>
         </div>
-        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-          <div class="service-item position-relative h-100">
-            <div class="service-text rounded p-4 text-center">
-              <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width: 64px; height: 64px;">
-                <img class="img-fluid" src="img/icon/icon-1.png" alt="Google Business Profile Optimization" onerror="this.src='img/icon/icon-1.png'">
-              </div>
-              <h5 class="mb-3 fs-6">Google Business Profile Optimization</h5>
-              <p class="mb-0 text-muted small text-limit-1">Dominate Google Maps and local search to attract high-intent local customers.</p>
-            </div>
-            <div class="service-btn rounded-0 rounded-bottom">
-              <a class="text-primary fw-medium" href="google-business-profile-optimization.html">Read More <i class="bi bi-chevron-double-right ms-1"></i></a>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-          <div class="service-item position-relative h-100">
-            <div class="service-text rounded p-4 text-center">
-              <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width: 64px; height: 64px;">
-                <img class="img-fluid" src="img/icon/GoogleAdworrds.png" alt="Google Ads Management Services" onerror="this.src='img/icon/icon-1.png'">
-              </div>
-              <h5 class="mb-3 fs-6">Google Ads Management Services</h5>
-              <p class="mb-0 text-muted small text-limit-1">Data-driven PPC campaigns designed to lower CPA, increase ROAS, and scale leads.</p>
-            </div>
-            <div class="service-btn rounded-0 rounded-bottom">
-              <a class="text-primary fw-medium" href="google-ads-management-services.html">Read More <i class="bi bi-chevron-double-right ms-1"></i></a>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
-          <div class="service-item position-relative h-100">
-            <div class="service-text rounded p-4 text-center">
-              <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width: 64px; height: 64px;">
-                <img class="img-fluid" src="img/icon/icon-2.png" alt="Meta Ads Management" onerror="this.src='img/icon/icon-1.png'">
-              </div>
-              <h5 class="mb-3 fs-6">Meta Ads Management</h5>
-              <p class="mb-0 text-muted small text-limit-1">High-converting Facebook & Instagram ad campaigns combining creative hooks with algorithmic targeting.</p>
-            </div>
-            <div class="service-btn rounded-0 rounded-bottom">
-              <a class="text-primary fw-medium" href="meta-ads-management.html">Read More <i class="bi bi-chevron-double-right ms-1"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer Start -->
-  <div class="container-fluid bg-dark footer mt-5 py-1 wow fadeIn" data-wow-delay="0.1s">
-    <div class="container py-5">
-      <div class="row g-5">
-        <div class="col-lg-3 col-md-6">
-          <h4 class="text-white mb-4">Our Office</h4>
-          <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Office No 3, opp vision academy near Tayyaba Masjid, Kandivali, laljipada, Kandivali West, Mumbai, Maharashtra 400067</p>
-          <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></p>
-          <p class="mb-2"><i class="fa fa-envelope me-3"></i>
-            <a href="mailto:enquiry@singularwebtech.com" class="text-white">enquiry@singularwebtech.com</a>
-          </p>
-          <div class="d-flex pt-3">
-            <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
-            <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
-            <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
-          </div>
+    <!-- ==================== H2: FAQ ==================== -->
+    <section class="sec sec-alt">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Common Questions</span>
+                <h2 class="sec-title mt-1">Frequently Asked Questions About Domain Registration</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="faq-q">Q. How do I register a domain?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Simply contact us with your desired domain name. We will check its availability, verify your business or personal details as required by ICANN regulations, process the payment, and configure the DNS settings for you.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.13s">
+                        <div class="faq-q">Q. How much does a domain name cost?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Standard .com and .in domains typically cost between &#8377;800 to &#8377;1,500 per year, depending on the registrar and current promotions. Premium domains or specialized extensions will vary. We will always provide a clear quote before registration.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.16s">
+                        <div class="faq-q">Q. .com vs .in: Which should I choose?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Choose .com if you plan to target a global audience or want the most universally recognized extension. Choose .in or .co.in if your primary customer base is in India, as it builds immediate local trust and relevance. If budget allows, registering both is the best brand-protection strategy.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.19s">
+                        <div class="faq-q">Q. How long does domain registration last?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Domains are registered in increments of 1 to 10 years. You must renew the domain before it expires to maintain ownership.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.22s">
+                        <div class="faq-q">Q. Can I transfer my existing domain to you?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">Yes. As long as the domain is older than 60 days and not currently locked or in a redemption period, we can initiate a smooth transfer process. We will handle the technical steps and ensure your website experiences zero downtime during the transition.</div>
+                    </div>
+                    <div class="faq-item wow fadeInUp" data-wow-delay="0.25s">
+                        <div class="faq-q">Q. What happens when a domain expires?<i class="bi bi-plus-lg fi"></i></div>
+                        <div class="faq-a">If a domain expires, it enters a grace period (usually 30 days) where you can still renew it at the standard price. After that, it may enter a costly redemption period, and eventually, it becomes available for anyone else to register. Auto-renewal prevents this entirely.</div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="col-lg-3 col-md-6">
+    </section>
+
+    <!-- ==================== OUR SERVICES ==================== -->
+    <section class="sec">
+        <div class="container">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <span class="eyebrow">Our Services</span>
+                <h2 class="sec-title mt-1">Explore Our Other Services</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-code-square ri"></i>
+                            <h6>Website Creation</h6>
+                            <p>Fast, secure, and SEO-ready custom websites that turn visitors into customers.</p>
+                            <a href="website-development-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-graph-up ri"></i>
+                            <h6>Google Ads</h6>
+                            <p>ROI-driven PPC campaigns that drive qualified traffic and generate leads.</p>
+                            <a href="google-ads-services-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-share ri"></i>
+                            <h6>Meta Ads</h6>
+                            <p>Facebook and Instagram advertising that turns reach into leads and sales.</p>
+                            <a href="meta-ads-services-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-search ri"></i>
+                            <h6>SEO</h6>
+                            <p>Data-driven SEO that grows organic traffic and AI search visibility.</p>
+                            <a href="seo-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.15s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-geo-alt ri"></i>
+                            <h6>Google Business Profile</h6>
+                            <p>Dominate local search and the Google Maps 3-Pack for your area.</p>
+                            <a href="google-business-profile-optimization-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="rel-card">
+                        <div class="rel-top"></div>
+                        <div class="rel-body">
+                            <i class="bi bi-credit-card ri"></i>
+                            <h6>Payment Gateway</h6>
+                            <p>Integrate Razorpay, Cashfree, and Stripe seamlessly into your website.</p>
+                            <a href="payment-gateway-integration-for-businesses.html">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-sec">
+        <div class="container position-relative text-center">
+            <div class="wow fadeInUp" data-wow-delay="0.1s">
+                <span class="d-inline-block px-3 py-2 rounded-pill mb-3 fw-bold" style="background:rgba(255,255,255,0.12);color:#fff;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase">Get Started Today</span>
+                <h2>Ready to Claim Your Domain Name?</h2>
+                <p class="sub">Contact Singular Web Tech for domain registration and hosting at competitive prices.</p>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <a href="#getQuote" data-bs-toggle="modal" class="btn-cta-w"><i class="bi bi-search"></i>Check Availability</a>
+                    <a href="tel:8108062510" class="btn-cta-o"><i class="fa fa-phone-alt"></i>+91 81080 62510</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="container-fluid bg-dark footer mt-0 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Our Office</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Office No 3, opp vision academy near Tayyaba Masjid, Kandivali, laljipada, Kandivali West, Mumbai, Maharashtra 400067</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a class="text-white" href="tel:8108062510">+91 8108062510</a> / <a class="text-white" href="tel:8169144071">8169144071</a></p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a class="text-white" href="mailto:enquiry@singularwebtech.com">enquiry@singularwebtech.com</a></p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.facebook.com/Sinwebtech?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://instagram.com/singularwebtech2020?igshid=MzNlNGNkZWQ4Mg=="><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                                <div class="col-lg-3 col-md-6">
                     <h4 class="text-white mb-4">Quick Links</h4>
                     <a class="btn btn-link" href="about.html">About Us</a>
                     <a class="btn btn-link" href="contact.html">Contact Us</a>
@@ -702,44 +906,55 @@
                     <a class="btn btn-link" href="suport.html">Support</a>
                     <a class="btn btn-link" href="blogs.html">Blogs</a>
                 </div>
-        <div class="col-lg-3 col-md-6">
+                                <div class="col-lg-3 col-md-6">
                     <h4 class="text-white mb-4">Our Services</h4>
                     <a class="btn btn-link" href="web-designing.html">Web Designing</a>
-                    <a class="btn btn-link" href="web-development.html">Web Development</a>
+                    <a class="btn btn-link" href="website-development-for-businesses.html">Web Development</a>
+                    <a class="btn btn-link" href="google-business-profile-optimization-for-businesses.html">Google Business Profile</a>
+                    <a class="btn btn-link" href="google-ads-services-for-businesses.html">Google Ads</a>
+                    <a class="btn btn-link" href="meta-ads-services-for-businesses.html">Meta Ads</a>
+                    <a class="btn btn-link" href="seo-for-businesses.html">SEO</a>
                     <a class="btn btn-link" href="domain-registration.html">Domain Registration</a>
                     <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
                     <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
                     <a class="btn btn-link" href="payment-gateway.html">Payment Gateway</a>
-                    <a class="btn btn-link" href="google-adworrds.html">Google Ads</a>
-                    <a class="btn btn-link" href="seo.html">SEO</a>
                 </div>
-        <div class="col-lg-3 col-md-6">
-          <h4 class="text-white mb-4">Business Hours</h4>
-          <p class="mb-1">Monday - Friday</p>
-          <h6 class="text-light">09:00 am - 07:00 pm</h6>
-          <p class="mb-1">Saturday</p>
-          <h6 class="text-light">09:00 am - 12:00 pm</h6>
-          <p class="mb-1">Sunday</p>
-          <h6 class="text-light">Closed</h6>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Business Hours</h4>
+                    <p class="mb-1">Monday - Friday</p><h6 class="text-light">09:00 am - 07:00 pm</h6>
+                    <p class="mb-1">Saturday</p><h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1">Sunday</p><h6 class="text-light">Closed</h6>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-  </div>
-  <!-- Footer End -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="fw-medium text-light" href="#">Singular Web-Tech</a>, All Right Reserved.</div>
+                <div class="col-md-6 text-center text-md-end">Designed By <a class="fw-medium text-light" href="#">Singular Web-Tech</a></div>
+            </div>
+        </div>
+    </div>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
 
-  <!-- Back to Top -->
-  <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-  <!-- JavaScript Libraries -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="lib/wow/wow.min.js"></script>
-  <script src="lib/easing/easing.min.js"></script>
-  <script src="lib/waypoints/waypoints.min.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-  <!-- Template Javascript -->
-  <script src="js/main.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.querySelectorAll('.faq-q').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.closest('.faq-item');
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+    </script>
 </body>
 </html>

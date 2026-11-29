@@ -77,32 +77,32 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
           <div class="navbar-nav">
-            <a href="index.html" class="nav-item d-none d-md-block">
-              <img src="img/Logo_singular-final.png" class="navbar-brand" style="width: 50px;" alt="Logo">
-            </a>
-            <a href="index.html" class="nav-item nav-link">Home</a>
-            <a href="about.html" class="nav-item nav-link">About</a>
-            <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Services</a>
-                            <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0 shadow">
-                                <a href="web-designing.html" class="dropdown-item">Web Designing</a>
-                                <a href="web-development.html" class="dropdown-item">Web Development</a>
-                                <a href="domain-registration.html" class="dropdown-item">Domain Registration</a>
-                                <a href="web-hosting.html" class="dropdown-item">Web Hosting</a>
-                                <a href="email-hosting.html" class="dropdown-item">Email Hosting</a>
-                                <a href="payment-gateway.html" class="dropdown-item">Payment Gateway</a>
-                                <a href="google-adworrds.html" class="dropdown-item">Google Ads</a>
-                                <a href="seo.html" class="dropdown-item">SEO</a>
-                            </div>
-                        </div>
-            <a href="work.html" class="nav-item nav-link">Work</a>
-            <a href="reviews.html" class="nav-item nav-link">Reviews</a>
-            <a href="suport.html" class="nav-item nav-link">Support</a>
-            <a href="blogs.html" class="nav-item nav-link active">Blogs</a>Blogs</a>
-            <a href="contact.html" class="nav-item nav-link">Contact</a>
+              <a href="index.html" class="nav-item d-none d-md-block">
+                  <img src="img/Logo_singular-final.png" class="navbar-brand" style="width: 50px;" alt="Logo">
+              </a>
+              <a href="index.html" class="nav-item nav-link">Home</a>
+              <a href="about.html" class="nav-item nav-link">About</a>
+              <div class="nav-item dropdown">
+                  <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Services</a>
+                  <div class="dropdown-menu bg-light rounded-0 rounded-bottom m-0">
+                      <a href="web-designing.html" class="dropdown-item">Web Designing</a>
+                      <a href="web-development.html" class="dropdown-item">Web Development</a>
+                      <a href="domain-registration.html" class="dropdown-item">Domain Registration</a>
+                      <a href="web-hosting.html" class="dropdown-item">Web Hosting</a>
+                      <a href="email-hosting.html" class="dropdown-item">Email Hosting</a>
+                      <a href="payment-gateway.html" class="dropdown-item active">Payment Gateway</a>
+                      <a href="google-adworrds.html" class="dropdown-item">Google Ads</a>
+                      <a href="seo.html" class="dropdown-item">SEO</a>
+                  </div>
+              </div>
+              <a href="work.html" class="nav-item nav-link">Work</a>
+              <a href="reviews.html" class="nav-item nav-link">Reviews</a>
+              <a href="suport.html" class="nav-item nav-link">Support</a>
+              <a href="blogs.html" class="nav-item nav-link">Blogs</a>
+              <a href="contact.html" class="nav-item nav-link">Contact</a>
           </div>
           <div class="ms-auto">
-            <a href="" class="btn btn-primary rounded-pill py-2 px-3" data-bs-toggle="modal" data-bs-target="#getQuote">Get A Quote</a>
+              <a href="#getQuote" data-bs-toggle="modal" class="btn btn-primary rounded-pill py-2 px-4">Get A Quote</a>
           </div>
         </div>
       </nav>
@@ -111,63 +111,39 @@
   <!-- Navbar End -->
 
   <!-- Get A Quote Modal -->
-  <div class="modal modal-video fade" id="getQuote" tabindex="-1" aria-labelledby="getQuoteLabel" aria-hidden="true">
-    <div class="modal-dialog">
-      <div class="modal-content rounded-0">
-        <div class="modal-header">
-          <h3 class="modal-title" id="getQuoteLabel">Get A Free Quote</h3>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body p-4">
-          <form>
-            <div class="row g-3">
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="text" class="form-control" id="name" placeholder="Your Name" required>
-                  <label for="name">Your Name</label>
-                </div>
+  <div class="modal fade" id="getQuote" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+              <div class="modal-header border-0 pb-0">
+                  <h5 class="modal-title fw-bold">Get A Quote</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
               </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="email" class="form-control" id="mail" placeholder="Your Email" required>
-                  <label for="mail">Your Email</label>
-                </div>
+              <div class="modal-body p-4">
+                  <form>
+                      <div class="row g-3">
+                          <div class="col-sm-6"><div class="form-floating"><input type="text" class="form-control" id="qn" placeholder="Name"><label for="qn">Your Name</label></div></div>
+                          <div class="col-sm-6"><div class="form-floating"><input type="tel" class="form-control" id="qp" placeholder="Mobile"><label for="qp">Mobile Number</label></div></div>
+                          <div class="col-12"><div class="form-floating"><input type="email" class="form-control" id="qe" placeholder="Email"><label for="qe">Email Address</label></div></div>
+                          <div class="col-12"><div class="form-floating">
+                              <select class="form-select" id="qs">
+                                  <option>Website Development Services</option>
+                                  <option>Google Business Profile Optimization</option>
+                                  <option>Google Ads Management Services</option>
+                                  <option>Meta Ads Management</option>
+                                  <option>SEO Services</option>
+                                  <option>Domain Registration</option>
+                                  <option>Web Hosting</option>
+                                  <option selected>Payment Gateway Integration Services</option>
+                              </select>
+                              <label for="qs">Service Required</label>
+                          </div></div>
+                          <div class="col-12"><div class="form-floating"><textarea class="form-control" id="qm" placeholder="Brief Project Details" style="height:85px"></textarea><label for="qm">Brief Project Details</label></div></div>
+                          <div class="col-12"><button class="btn btn-primary w-100 py-3 fw-bold rounded-pill" type="submit">Send My Request</button></div>
+                      </div>
+                  </form>
               </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <input type="text" class="form-control" id="mobile" placeholder="Your Mobile" required>
-                  <label for="mobile">Your Mobile</label>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="form-floating">
-                  <select class="form-select" id="service">
-                    <option value="Website Development Services">Website Development Services</option>
-                    <option value="Google Business Profile Optimization">Google Business Profile Optimization</option>
-                    <option value="Google Ads Management Services">Google Ads Management Services</option>
-                    <option value="Meta Ads Management">Meta Ads Management</option>
-                    <option value="SEO Services">SEO Services</option>
-                    <option value="Payment Gateway Integration Services" selected>Payment Gateway Integration Services</option>
-                    <option value="Web Hosting Services">Web Hosting Services</option>
-                    <option value="Domain Registration Services">Domain Registration Services</option>
-                  </select>
-                  <label for="service">Selected Service</label>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="form-floating">
-                  <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 120px"></textarea>
-                  <label for="message">Project Requirements</label>
-                </div>
-              </div>
-              <div class="col-12 text-center">
-                <button class="btn btn-primary w-100 py-3" type="submit">Submit Request</button>
-              </div>
-            </div>
-          </form>
-        </div>
+          </div>
       </div>
-    </div>
   </div>
   <!-- Modal End -->
 
@@ -711,26 +687,28 @@
             <a class="btn btn-square btn-light rounded-circle me-2" target="_blank" href="https://www.linkedin.com/company/96451625/admin/feed/posts/"><i class="fab fa-linkedin-in"></i></a>
           </div>
         </div>
-        <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Quick Links</h4>
-                    <a class="btn btn-link" href="about.html">About Us</a>
-                    <a class="btn btn-link" href="contact.html">Contact Us</a>
-                    <a class="btn btn-link" href="work.html">Our Work</a>
-                    <a class="btn btn-link" href="terms-condition.html">Terms &amp; Condition</a>
-                    <a class="btn btn-link" href="suport.html">Support</a>
-                    <a class="btn btn-link" href="blogs.html">Blogs</a>
-                </div>
-        <div class="col-lg-3 col-md-6">
-                    <h4 class="text-white mb-4">Our Services</h4>
-                    <a class="btn btn-link" href="web-designing.html">Web Designing</a>
-                    <a class="btn btn-link" href="web-development.html">Web Development</a>
-                    <a class="btn btn-link" href="domain-registration.html">Domain Registration</a>
-                    <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
-                    <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
-                    <a class="btn btn-link" href="payment-gateway.html">Payment Gateway</a>
-                    <a class="btn btn-link" href="google-adworrds.html">Google Ads</a>
-                    <a class="btn btn-link" href="seo.html">SEO</a>
-                </div>
+                <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Quick Links</h4>
+            <a class="btn btn-link" href="about.html">About Us</a>
+            <a class="btn btn-link" href="contact.html">Contact Us</a>
+            <a class="btn btn-link" href="work.html">Our Work</a>
+            <a class="btn btn-link" href="terms-condition.html">Terms &amp; Condition</a>
+            <a class="btn btn-link" href="suport.html">Support</a>
+            <a class="btn btn-link" href="blogs.html">Blogs</a>
+        </div>
+                <div class="col-lg-3 col-md-6">
+            <h4 class="text-white mb-4">Our Services</h4>
+            <a class="btn btn-link" href="web-designing.html">Web Designing</a>
+            <a class="btn btn-link" href="website-development-for-businesses.html">Web Development</a>
+            <a class="btn btn-link" href="google-business-profile-optimization-for-businesses.html">Google Business Profile</a>
+            <a class="btn btn-link" href="google-ads-services-for-businesses.html">Google Ads</a>
+            <a class="btn btn-link" href="meta-ads-services-for-businesses.html">Meta Ads</a>
+            <a class="btn btn-link" href="seo-for-businesses.html">SEO</a>
+            <a class="btn btn-link" href="domain-registration.html">Domain Registration</a>
+            <a class="btn btn-link" href="web-hosting.html">Web Hosting</a>
+            <a class="btn btn-link" href="email-hosting.html">Email Hosting</a>
+            <a class="btn btn-link" href="payment-gateway.html">Payment Gateway</a>
+        </div>
         <div class="col-lg-3 col-md-6">
           <h4 class="text-white mb-4">Business Hours</h4>
           <p class="mb-1">Monday - Friday</p>
